@@ -1,0 +1,20 @@
+{
+  "status": "failed",
+  "project_id": "PROJECT-001",
+  "started_at": "2026-12-16T16:01:27.464139Z",
+  "finished_at": "2026-12-16T16:01:27.467573Z",
+  "last_completed_stage": "early_duplicate_check",
+  "request_state": "response_received",
+  "metrics": {
+    "requested_model": "simulated-gpt-model",
+    "actual_returned_model": "simulated-gpt-model",
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "openai_call_duration_seconds": 0.0,
+    "notion_duplicate_check_duration_seconds": 1.1658994480967522e-06,
+    "notion_delivery_duration_seconds": null,
+    "total_workflow_duration_seconds": 0.0033823749981820583
+  },
+  "error": "LLM response validation failed:\n1 validation error for StoryboardResponse\nscenes\n  Field required [type=missing, input_value={'status': 'success', 'ti...scenes', 'warnings': []}, input_type=dict]\n    For further information visit <REDACTED_URL>"
+}

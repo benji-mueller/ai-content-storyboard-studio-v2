@@ -1,0 +1,20 @@
+{
+  "status": "failed",
+  "project_id": null,
+  "started_at": "2026-12-16T16:01:27.448341Z",
+  "finished_at": "2026-12-16T16:01:27.450370Z",
+  "last_completed_stage": "none",
+  "request_state": "request_not_prepared",
+  "metrics": {
+    "requested_model": null,
+    "actual_returned_model": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "openai_call_duration_seconds": null,
+    "notion_duplicate_check_duration_seconds": null,
+    "notion_delivery_duration_seconds": null,
+    "total_workflow_duration_seconds": 0.0013732908992096782
+  },
+  "error": "Input validation failed: 1 validation error for InputData\nsource.source_content\n  Field required [type=missing, input_value={'source_id': 'SONY-001',...ource_pages': '30 (GB)'}, input_type=dict]\n    For further information visit <REDACTED_URL>"
+}

@@ -1,0 +1,37 @@
+{
+  "illustration_style": "Colourful minimalist 2D vector animation with simplified technical details and clean lines",
+  "presenter": {
+    "identity": "A cheerful, stylized young person representing a media student",
+    "appearance": "Flat, minimal facial features and expressive posture, consistent with an approachable educational style",
+    "clothing": "Casual, modern attire in simple shapes and bright colors, consistent across scenes"
+  },
+  "camera": "Static framing with clear focus on action and product details; varied shot types according to storyboard (wide, medium, close-up)",
+  "environment": "Minimalist background using soft gradient and subtle camera-related iconography to reinforce the photography theme without clutter",
+  "lighting": "Soft, even lighting with gentle shadows to maintain clarity and consistent vibrant color appeal",
+  "colour_palette": [
+    "#2D9CDB",
+    "#56CCF2",
+    "#6FCF97",
+    "#F2994A",
+    "#F2C94C",
+    "#F2F2F2",
+    "#333333"
+  ],
+  "aspect_ratio": "16:9",
+  "consistency_requirements": [
+    "Maintain the same presenter design and colors across all scenes",
+    "Use a uniform, colorful minimalist vector style for all technical illustrations",
+    "Keep backgrounds minimal and consistent to avoid distraction",
+    "Use consistent iconography style and font for on-screen text",
+    "Ensure lighting and shadowing remain subtle and uniform",
+    "Camera angles speciﬁed per scene (wide, medium, close-up) must be respected for visual clarity"
+  ],
+  "negative_constraints": [
+    "No embedded captions or narration in the illustrations",
+    "No borders or labels embedded in images other than specified minimal on-screen text",
+    "Avoid overly realistic or photographic rendering styles",
+    "Do not invent technical controls, functionality or camera model details",
+    "No greeting or promotional visual elements",
+    "No visual clutter or complex backgrounds"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "project_id": "CREATIVE-006",
+  "recorded_at": "2026-12-17T16:30:09.104608Z",
+  "input_record_sha256": "5a7e3ce395458c392d6358c543b2139dad46b81f213354c0b1f9c7089a9bcddd",
+  "manifest_sha256": "14d550b9a286e02ae1ac4a21a55185e8671f20df04b6b0e797b9ffb0ab89e1e7",
+  "asset_hashes": {
+    "1": "5cc5b528496ee39c1a2242cd3248c66f98060ab0c91e20bcdde91dcde539d2d7",
+    "2": "e97ec221dd1f2a7bdf8001541b16984ff6cb83c457acae5a1211eaa26690cb1e",
+    "3": "a4d68aa20fc8386e1a5ea51939d8f74aa996fb6b854635ef22c766169db091ef",
+    "4": "bb6649ab9491e9f8cbdb1bb5d394ccad30830185bdee80a86af0ee8d3b7fee4b",
+    "5": "b91124f15224d5db7ba2fea9a0ec054a687356ce603e1fdf69feae43fdbf3668",
+    "6": "dff2ecce5c154d15837162dfac1681a2984f545b78608e470372c12c452b3e6d"
+  },
+  "output_path": "exports/storyboard.html",
+  "output_sha256": "50b06303a1e63c3e7a5829e07dd13fbf92e85f05596692df965340dfda34471f",
+  "validation": {
+    "status": "passed",
+    "scene_count": 6,
+    "visual_mode_scene_count": 6,
+    "production_mode_scene_count": 6,
+    "embedded_images": 6,
+    "external_resources": false,
+    "narration_preserved": true,
+    "source_quotes_preserved": true
+  },
+  "status": "success",
+  "editorial_note": "Illustrations are conceptual and have not been technically verified camera representations."
+}

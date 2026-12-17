@@ -1,0 +1,168 @@
+{
+  "project_id": "CREATIVE-008",
+  "status": "success",
+  "storyboard_sha256": "6ac9aaca77794f497daa7b616218dcea0e93de457f433d68bb189a19e4ec2fb2",
+  "generation_settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "speed": 1.0,
+    "instructions": "Speak in clear, friendly, natural educational English, suitable for media students aged 16–20. Use a confident but relaxed delivery. Speak only the supplied narration, without adding or omitting words.",
+    "timeout_seconds": 60,
+    "max_requests": 6,
+    "max_retries": 0,
+    "target_words_per_minute": 130.0,
+    "narration_reserve_fraction": 0.8,
+    "preflight_cost_per_request_usd": 0.05
+  },
+  "planned_requests": 6,
+  "completed_requests": 6,
+  "empty_narration_scenes": [],
+  "preflight_estimated_cost_usd": 0.30000000000000004,
+  "cost_basis": "application-side planning estimate per nonempty scene; not a billing cap",
+  "attempts": [
+    {
+      "scene_number": 1,
+      "status": "generated",
+      "timing_status": "PASS"
+    },
+    {
+      "scene_number": 2,
+      "status": "generated",
+      "timing_status": "PASS"
+    },
+    {
+      "scene_number": 3,
+      "status": "generated",
+      "timing_status": "PASS"
+    },
+    {
+      "scene_number": 4,
+      "status": "generated",
+      "timing_status": "PASS"
+    },
+    {
+      "scene_number": 5,
+      "status": "generated",
+      "timing_status": "PASS"
+    },
+    {
+      "scene_number": 6,
+      "status": "generated",
+      "timing_status": "PASS"
+    }
+  ],
+  "assets": [
+    {
+      "scene_number": 1,
+      "narration": "Learn to take your first photo using Intelligent Auto mode.",
+      "narration_sha256": "8283b8307def94d45ca4b3f677d8970a72aa248d4fcfc3b0f50b8605d3fdfb5c",
+      "path": "audio/scene_001.mp3",
+      "mime_type": "audio/mpeg",
+      "scene_duration_seconds": 8.0,
+      "word_count": 10,
+      "estimated_duration_seconds": 4.615384615384616,
+      "measured_duration_seconds": 3.96,
+      "narration_budget_seconds": 6.4,
+      "remaining_visual_time_seconds": 4.04,
+      "timing_status": "PASS",
+      "audio_sha256": "9b73636cab10d40db80e8459130134a14d97822328d2e0d92215f3ded65a9483",
+      "generation_duration_seconds": 1.8065559591632336,
+      "usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "scene_number": 2,
+      "narration": "Select Intelligent Auto mode with the mode dial and lock release button.",
+      "narration_sha256": "3645de6d53b05a6454d7cba3fb91543a9c718018d5d8041c351ac6c2d307c966",
+      "path": "audio/scene_002.mp3",
+      "mime_type": "audio/mpeg",
+      "scene_duration_seconds": 10.0,
+      "word_count": 12,
+      "estimated_duration_seconds": 5.538461538461538,
+      "measured_duration_seconds": 4.752,
+      "narration_budget_seconds": 8.0,
+      "remaining_visual_time_seconds": 5.248,
+      "timing_status": "PASS",
+      "audio_sha256": "51ed77853fe2e57eb3035d6851b90bb59bb690550499fe11f9d98f3617128d6a",
+      "generation_duration_seconds": 1.073046375066042,
+      "usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "scene_number": 3,
+      "narration": "Compose your image using the viewfinder or monitor screen.",
+      "narration_sha256": "55d5f44c3956ba7eed6653b8a248396cb08ec0e9faadd2cdb19f28cca3e61f08",
+      "path": "audio/scene_003.mp3",
+      "mime_type": "audio/mpeg",
+      "scene_duration_seconds": 10.0,
+      "word_count": 9,
+      "estimated_duration_seconds": 4.153846153846154,
+      "measured_duration_seconds": 4.656,
+      "narration_budget_seconds": 8.0,
+      "remaining_visual_time_seconds": 5.344,
+      "timing_status": "PASS",
+      "audio_sha256": "a7985f4ef8fc8c9564b1578e8d602fa9a99f5071d1dea8bfe033469551acf659",
+      "generation_duration_seconds": 1.1110491659492254,
+      "usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "scene_number": 4,
+      "narration": "Adjust zoom if a zoom lens is attached to the camera.",
+      "narration_sha256": "4e1e3b777fb84b1843e8c0eb68442c0933dc3a9234a638b6c8d88f5eeaa752c1",
+      "path": "audio/scene_004.mp3",
+      "mime_type": "audio/mpeg",
+      "scene_duration_seconds": 8.0,
+      "word_count": 11,
+      "estimated_duration_seconds": 5.0769230769230775,
+      "measured_duration_seconds": 3.768,
+      "narration_budget_seconds": 6.4,
+      "remaining_visual_time_seconds": 4.232,
+      "timing_status": "PASS",
+      "audio_sha256": "437951a0015cbce304ac3da3e5f7d5a34e0b501742083bb60c66b9a628231283",
+      "generation_duration_seconds": 0.8877097079530358,
+      "usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "scene_number": 5,
+      "narration": "Press the shutter button halfway to focus. Wait for the focus indicator to light up.",
+      "narration_sha256": "8acb5595b82118d558e54ab045cbb628ba5f4ba34f41d8b42f7b42af85cd12ea",
+      "path": "audio/scene_005.mp3",
+      "mime_type": "audio/mpeg",
+      "scene_duration_seconds": 12.0,
+      "word_count": 15,
+      "estimated_duration_seconds": 6.923076923076923,
+      "measured_duration_seconds": 5.064,
+      "narration_budget_seconds": 9.600000000000001,
+      "remaining_visual_time_seconds": 6.936,
+      "timing_status": "PASS",
+      "audio_sha256": "6ce5f6850731142c1722ef8c523420578e5fd9fcbc7479d2e177b514454aa8f2",
+      "generation_duration_seconds": 1.1889631249941885,
+      "usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "scene_number": 6,
+      "narration": "When focused, press the shutter button fully to take the photograph.",
+      "narration_sha256": "70ea312b6c00384e786fb03962786e896ec7819ef501bd146e56ae4357ef1b51",
+      "path": "audio/scene_006.mp3",
+      "mime_type": "audio/mpeg",
+      "scene_duration_seconds": 12.0,
+      "word_count": 11,
+      "estimated_duration_seconds": 5.0769230769230775,
+      "measured_duration_seconds": 4.368,
+      "narration_budget_seconds": 9.600000000000001,
+      "remaining_visual_time_seconds": 7.632,
+      "timing_status": "PASS",
+      "audio_sha256": "90c54f44744d943d4e1e29e84bc1b8ee4354601d3d4af11914607c23508f9627",
+      "generation_duration_seconds": 1.3516312080901116,
+      "usage": null,
+      "estimated_cost_usd": null
+    }
+  ],
+  "production_ready": true,
+  "preview_status": "production_ready",
+  "manifest_published": true,
+  "recorded_at": "2026-12-17T18:20:07.696915+00:00"
+}

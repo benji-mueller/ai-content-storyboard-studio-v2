@@ -1,0 +1,21 @@
+{
+  "source": {
+    "source_id": "SONY-001",
+    "source_title": "Sony Alpha 7R III Instruction Manual",
+    "source_reference": "47287794M.pdf",
+    "source_pages": "30 (GB)",
+    "source_content": "Select Intelligent Auto mode using the mode dial and its lock release button. Compose the image using the viewfinder or monitor. Adjust the zoom if a zoom lens is attached. Press the shutter button halfway to focus. When the focus indicator lights up, press the shutter button fully to take the photograph."
+  },
+  "creative_brief": {
+    "project_id": "CREATIVE-008",
+    "topic": "Taking your first photograph",
+    "target_audience": "Media students aged 16–20 with limited photography experience",
+    "learning_objective": "Take a photograph using Intelligent Auto mode.",
+    "content_format": "video_tutorial",
+    "duration_seconds": 60,
+    "language": "English",
+    "tone": "Engaging, clear and accessible",
+    "visual_style": "Colourful minimalist 2D vector animation, simplified technical illustrations, consistent visual identity",
+    "additional_instructions": "AUDIOVISUAL COMMUNICATION REQUIREMENTS\n\n1. Narration should communicate only the essential learning action.\n2. Let the illustrations demonstrate physical actions and technical details.\n3. Use on-screen text for product names and technical labels where appropriate.\n4. Avoid repeating information already communicated visually.\n5. Avoid unnecessary greetings, filler, introductions and promotional language.\n6. Avoid repeatedly mentioning the full camera model name.\n7. Aim for approximately 8–10 narration words per scene where possible. This is creative guidance, not a hard validation rule.\n8. Prefer short, natural, actionable sentences.\n9. Preserve all essential source-supported learning steps.\n10. Leave sufficient time for visual demonstrations and pauses.\n\nPRODUCTION REQUIREMENTS\n\n11. Create an animated e-learning storyboard with exactly six scenes:\n\n- Introduction\n- Selecting Intelligent Auto mode\n- Composing the image\n- Adjusting zoom, if a zoom lens is attached\n- Focusing\n- Taking the photograph\n\n12. Keep the total video duration at exactly 60 seconds.\n13. Keep total narration at or below 100 words.\n14. Target a calm speaking speed of approximately 130 words per minute, with reserved time for pauses, demonstrations and visual comprehension.\n15. Describe clear, visually communicable actions suitable for simplified 2D vector animation. Keep the visual identity consistent across scenes.\n16. Keep on-screen text short and easy to read.\n17. Do not invent camera functionality, control positions, technical specifications or factual claims unsupported by the source.\n18. Preserve source quotations for instructional content and retain the existing human-review requirement.\n19. Ensure that each scene can serve as the foundation for one automated illustrated storyboard frame."
+  }
+}

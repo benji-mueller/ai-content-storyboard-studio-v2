@@ -1,0 +1,12 @@
+{
+  "available": true,
+  "requested_model": "simulated-gpt-model",
+  "model": "simulated-gpt-model",
+  "finish_reason": "stop",
+  "content": "{\"status\": \"success\", \"title\": \"Missing scenes\", \"warnings\": []}",
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null
+  }
+}

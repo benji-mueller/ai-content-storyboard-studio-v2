@@ -1,0 +1,78 @@
+{
+  "project_id": "CREATIVE-006",
+  "source_id": "SONY-001",
+  "source_title": "Sony Alpha 7R III Instruction Manual",
+  "source_reference": "47287794M.pdf",
+  "source_pages": "30 (GB)",
+  "title": "Taking Your First Photograph with Sony Alpha 7R III Intelligent Auto Mode",
+  "target_audience": "Complete photography beginners with no technical knowledge",
+  "learning_objective": "Take a photograph using Intelligent Auto mode.",
+  "content_format": "video_tutorial",
+  "language": "English",
+  "duration_seconds": 60,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "scene_title": "Introduction",
+      "duration_seconds": 8,
+      "shot_type": "medium_shot",
+      "visual_direction": "Presenter standing calmly in front of a bright, neutral background holding the Sony Alpha 7R III camera, smiling reassuringly towards the viewer.",
+      "narration": "Let's learn to take your first photo using Intelligent Auto mode. It's simple.",
+      "on_screen_text": "Taking Your First Photo",
+      "source_quote": null
+    },
+    {
+      "scene_number": 2,
+      "scene_title": "Selecting Intelligent Auto Mode",
+      "duration_seconds": 10,
+      "shot_type": "close_up",
+      "visual_direction": "Close-up on the camera’s mode dial and lock release button. Presenter’s hand grips the dial, pressing the lock release and rotating it to Intelligent Auto mode.",
+      "narration": "Turn the mode dial by pressing the lock release button. Choose Intelligent Auto mode.",
+      "on_screen_text": "Select Intelligent Auto Mode",
+      "source_quote": "Select Intelligent Auto mode using the mode dial and its lock release button."
+    },
+    {
+      "scene_number": 3,
+      "scene_title": "Composing the Image",
+      "duration_seconds": 10,
+      "shot_type": "over_the_shoulder",
+      "visual_direction": "Over the shoulder shot showing the camera’s viewfinder and monitor screen displaying a simple scene. Presenter frames the shot carefully.",
+      "narration": "Use the viewfinder or monitor to frame your picture.",
+      "on_screen_text": "Compose Your Image",
+      "source_quote": "Compose the image using the viewfinder or monitor."
+    },
+    {
+      "scene_number": 4,
+      "scene_title": "Adjusting Zoom",
+      "duration_seconds": 8,
+      "shot_type": "close_up",
+      "visual_direction": "Close-up on the lens zoom ring being gently rotated by the presenter’s fingers, widening or narrowing the view on the monitor.",
+      "narration": "If there’s a zoom lens, turn its ring to get closer or farther.",
+      "on_screen_text": "Adjust Zoom (if zoom lens)",
+      "source_quote": "Adjust the zoom if a zoom lens is attached."
+    },
+    {
+      "scene_number": 5,
+      "scene_title": "Focusing",
+      "duration_seconds": 12,
+      "shot_type": "close_up",
+      "visual_direction": "Close-up on the presenter’s finger pressing the shutter button halfway. The focus indicator lights up on the monitor display.",
+      "narration": "Press the shutter button halfway to focus. When the focus indicator lights up, your picture is ready to take.",
+      "on_screen_text": "Half-Press to Focus",
+      "source_quote": "Press the shutter button halfway to focus. When the focus indicator lights up,"
+    },
+    {
+      "scene_number": 6,
+      "scene_title": "Taking the Photograph",
+      "duration_seconds": 12,
+      "shot_type": "medium_shot",
+      "visual_direction": "Presenter presses the shutter button fully, smiling gently as the camera takes the photo. The captured image briefly appears on the monitor.",
+      "narration": "Now, press the shutter button all the way down to capture your photograph. Congratulations!",
+      "on_screen_text": "Press Shutter to Take Photo",
+      "source_quote": "press the shutter button fully to take the photograph."
+    }
+  ],
+  "warnings": [],
+  "status": "draft",
+  "created_at": "2026-12-17T15:44:14.400310Z"
+}

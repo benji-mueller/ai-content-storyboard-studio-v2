@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 470" role="img" aria-labelledby="title desc">
+  <title id="title">Verification history and refinement cycles</title>
+  <desc id="desc">Successive review cycles move from a reported result through independent verification, correction and a new verification point.</desc>
+  <style>text{font-family:sans-serif;fill:#102a43}.step{fill:#fff;stroke:#486581;stroke-width:2}.review{fill:#fef3c7;stroke:#b45309;stroke-width:2}.fix{fill:#dcfce7;stroke:#15803d;stroke-width:2}.arrow{stroke:#486581;stroke-width:3;fill:none}</style>
+  <rect width="1150" height="470" fill="#f8fafc"/><text x="40" y="45" font-size="28" font-weight="bold">Verification history</text>
+  <rect class="step" x="55" y="155" width="180" height="80" rx="10"/><text x="145" y="188" text-anchor="middle" font-size="18" font-weight="bold">Reported result</text><text x="145" y="215" text-anchor="middle" font-size="16">assistant summary</text>
+  <rect class="review" x="315" y="155" width="180" height="80" rx="10"/><text x="405" y="188" text-anchor="middle" font-size="18" font-weight="bold">Independent review</text><text x="405" y="215" text-anchor="middle" font-size="16">reproduce and inspect</text>
+  <rect class="fix" x="575" y="155" width="180" height="80" rx="10"/><text x="665" y="188" text-anchor="middle" font-size="18" font-weight="bold">Correction</text><text x="665" y="215" text-anchor="middle" font-size="16">code or documentation</text>
+  <rect class="step" x="835" y="155" width="180" height="80" rx="10"/><text x="925" y="188" text-anchor="middle" font-size="18" font-weight="bold">Next verification</text><text x="925" y="215" text-anchor="middle" font-size="16">record result and limits</text>
+  <path class="arrow" d="M235 195h70"/><path d="m295 185 14 10-14 10" fill="#486581"/><path class="arrow" d="M495 195h70"/><path d="m555 185 14 10-14 10" fill="#486581"/><path class="arrow" d="M755 195h70"/><path d="m815 185 14 10-14 10" fill="#486581"/>
+  <path class="arrow" d="M1015 235c0 100-790 120-790 0"/><path d="m215 245 10-14 10 14" fill="#486581"/>
+  <text x="575" y="375" text-anchor="middle" font-size="18">A later review can refine the record without deleting the earlier history.</text>
+</svg>

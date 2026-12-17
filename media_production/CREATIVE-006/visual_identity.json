@@ -1,0 +1,26 @@
+{
+  "illustration_style": "professional black-and-white graphite pencil illustration",
+  "presenter": {
+    "identity": "consistent friendly adult female presenter with tied-back hair",
+    "appearance": "friendly adult female presenter with tied-back hair",
+    "clothing": "simple collared studio clothing, consistent across scenes"
+  },
+  "camera": "Sony Alpha 7R III with zoom lens",
+  "environment": "bright minimalist studio",
+  "lighting": "bright, soft, even studio lighting",
+  "colour_palette": ["black", "white", "graphite grey"],
+  "aspect_ratio": "16:9",
+  "consistency_requirements": [
+    "preserve the same female presenter, tied-back hair and collared clothing across scenes",
+    "preserve the Sony Alpha 7R III and zoom-lens appearance across scenes",
+    "preserve the bright minimalist studio, lighting direction and monochrome palette",
+    "change only the scene action, framing and composition required by the storyboard"
+  ],
+  "negative_constraints": [
+    "no embedded captions",
+    "no embedded narration",
+    "no borders",
+    "no storyboard labels",
+    "no other text"
+  ]
+}

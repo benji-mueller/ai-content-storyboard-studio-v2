@@ -1,0 +1,12 @@
+{
+  "requested_model": "simulated-gpt-model",
+  "model": "simulated-gpt-model",
+  "finish_reason": "stop",
+  "content": "{\"status\":\"success\",\"title\":\"Your first photograph\",\"scenes\":[{\"scene_number\":1,\"scene_title\":\"Introduction\",\"duration_seconds\":8,\"shot_type\":\"medium_shot\",\"visual_direction\":\"Presenter introduces the camera.\",\"narration\":\"Let's take your first photograph.\",\"on_screen_text\":\"Getting started\",\"source_quote\":null},{\"scene_number\":2,\"scene_title\":\"Select auto mode\",\"duration_seconds\":12,\"shot_type\":\"close_up\",\"visual_direction\":\"Show the mode dial and lock release button.\",\"narration\":\"Hold the lock release button and select Intelligent Auto.\",\"on_screen_text\":\"Intelligent Auto\",\"source_quote\":\"Select Intelligent Auto mode using the mode dial and its lock release button.\"},{\"scene_number\":3,\"scene_title\":\"Compose your image\",\"duration_seconds\":15,\"shot_type\":\"over_the_shoulder\",\"visual_direction\":\"Demonstrate framing using the camera monitor.\",\"narration\":\"Frame your subject and adjust the zoom if using a zoom lens.\",\"on_screen_text\":\"Frame your subject\",\"source_quote\":\"Compose the image using the viewfinder or monitor. Adjust the zoom if a zoom lens is attached.\"},{\"scene_number\":4,\"scene_title\":\"Focus\",\"duration_seconds\":15,\"shot_type\":\"close_up\",\"visual_direction\":\"Show the shutter button being pressed halfway.\",\"narration\":\"Press halfway and wait for the focus indicator.\",\"on_screen_text\":\"Half press to focus\",\"source_quote\":\"Press the shutter button halfway to focus.\"},{\"scene_number\":5,\"scene_title\":\"Capture the image\",\"duration_seconds\":10,\"shot_type\":\"close_up\",\"visual_direction\":\"Demonstrate pressing the shutter button fully.\",\"narration\":\"Now press the shutter button all the way down.\",\"on_screen_text\":\"Capture your image\",\"source_quote\":\"press the shutter button fully to take the photograph.\"}],\"warnings\":[]}",
+  "usage": {
+    "input_tokens": 10,
+    "output_tokens": 20,
+    "total_tokens": 30
+  },
+  "openai_call_duration_seconds": 2.125045284628868e-06
+}

@@ -1,0 +1,37 @@
+{
+  "project_id": "CREATIVE-001",
+  "source_record": "evidence/runs/CREATIVE-001-20261217T130704752415Z-dcf54829/04_output_record.json",
+  "validated_model": "FinalOutputRecord",
+  "profile": {
+    "required_scene_count": 6,
+    "required_total_duration_seconds": 60,
+    "maximum_total_narration_words": 100,
+    "target_words_per_minute": "130",
+    "reserved_time_fraction": "0.20",
+    "maximum_correction_attempts": 2
+  },
+  "scene_results": [
+    {"scene_number": 1, "scene_title": "Introduction to Intelligent Auto Mode", "duration_seconds": 10, "narration_word_count": 28, "maximum_permitted_words": 17, "word_surplus_or_remaining_capacity": {"type": "surplus", "words": 11}, "estimated_narration_duration_seconds": 12.92, "passes_scene_narration_budget": false},
+    {"scene_number": 2, "scene_title": "Selecting Intelligent Auto Mode", "duration_seconds": 12, "narration_word_count": 33, "maximum_permitted_words": 20, "word_surplus_or_remaining_capacity": {"type": "surplus", "words": 13}, "estimated_narration_duration_seconds": 15.23, "passes_scene_narration_budget": false},
+    {"scene_number": 3, "scene_title": "Composing Your Image", "duration_seconds": 12, "narration_word_count": 29, "maximum_permitted_words": 20, "word_surplus_or_remaining_capacity": {"type": "surplus", "words": 9}, "estimated_narration_duration_seconds": 13.38, "passes_scene_narration_budget": false},
+    {"scene_number": 4, "scene_title": "Adjusting Zoom (If Available)", "duration_seconds": 8, "narration_word_count": 22, "maximum_permitted_words": 13, "word_surplus_or_remaining_capacity": {"type": "surplus", "words": 9}, "estimated_narration_duration_seconds": 10.15, "passes_scene_narration_budget": false},
+    {"scene_number": 5, "scene_title": "Focusing the Shot", "duration_seconds": 8, "narration_word_count": 24, "maximum_permitted_words": 13, "word_surplus_or_remaining_capacity": {"type": "surplus", "words": 11}, "estimated_narration_duration_seconds": 11.08, "passes_scene_narration_budget": false},
+    {"scene_number": 6, "scene_title": "Taking the Photograph", "duration_seconds": 10, "narration_word_count": 19, "maximum_permitted_words": 17, "word_surplus_or_remaining_capacity": {"type": "surplus", "words": 2}, "estimated_narration_duration_seconds": 8.77, "passes_scene_narration_budget": false}
+  ],
+  "total_narration_word_count": 155,
+  "production_validation": {
+    "passed": false,
+    "violations": [
+      {"rule_id": "PROD-NARRATION-TOTAL-001", "scene_number": null, "expected": {"maximum_total_narration_words": 100}, "actual": {"total_narration_words": 155}, "message": "Narration contains 155 words; the maximum is 100.", "corrective_feedback": "Reduce total narration to 100 words or fewer while preserving the learning objective and factual meaning.", "severity": "error"},
+      {"rule_id": "PROD-NARRATION-SCENE-001", "scene_number": 1, "expected": {"maximum_words": 17}, "actual": {"word_count": 28, "duration_seconds": 10}, "message": "Scene 1 contains 28 narration words but its deterministic budget is 17.", "corrective_feedback": "Shorten scene 1 narration to 17 words or fewer while preserving the learning objective and source-grounded meaning.", "severity": "error"},
+      {"rule_id": "PROD-NARRATION-SCENE-001", "scene_number": 2, "expected": {"maximum_words": 20}, "actual": {"word_count": 33, "duration_seconds": 12}, "message": "Scene 2 contains 33 narration words but its deterministic budget is 20.", "corrective_feedback": "Shorten scene 2 narration to 20 words or fewer while preserving the learning objective and source-grounded meaning.", "severity": "error"},
+      {"rule_id": "PROD-NARRATION-SCENE-001", "scene_number": 3, "expected": {"maximum_words": 20}, "actual": {"word_count": 29, "duration_seconds": 12}, "message": "Scene 3 contains 29 narration words but its deterministic budget is 20.", "corrective_feedback": "Shorten scene 3 narration to 20 words or fewer while preserving the learning objective and source-grounded meaning.", "severity": "error"},
+      {"rule_id": "PROD-NARRATION-SCENE-001", "scene_number": 4, "expected": {"maximum_words": 13}, "actual": {"word_count": 22, "duration_seconds": 8}, "message": "Scene 4 contains 22 narration words but its deterministic budget is 13.", "corrective_feedback": "Shorten scene 4 narration to 13 words or fewer while preserving the learning objective and source-grounded meaning.", "severity": "error"},
+      {"rule_id": "PROD-NARRATION-SCENE-001", "scene_number": 5, "expected": {"maximum_words": 13}, "actual": {"word_count": 24, "duration_seconds": 8}, "message": "Scene 5 contains 24 narration words but its deterministic budget is 13.", "corrective_feedback": "Shorten scene 5 narration to 13 words or fewer while preserving the learning objective and source-grounded meaning.", "severity": "error"},
+      {"rule_id": "PROD-NARRATION-SCENE-001", "scene_number": 6, "expected": {"maximum_words": 17}, "actual": {"word_count": 19, "duration_seconds": 10}, "message": "Scene 6 contains 19 narration words but its deterministic budget is 17.", "corrective_feedback": "Shorten scene 6 narration to 17 words or fewer while preserving the learning objective and source-grounded meaning.", "severity": "error"}
+    ],
+    "warnings": [
+      {"rule_id": "PROD-ESTIMATE-001", "scene_number": null, "expected": {"duration_status": "estimated"}, "actual": {"target_words_per_minute": "130", "reserved_time_fraction": "0.20"}, "message": "Narration timing is estimated from word count; it is not measured speech duration.", "corrective_feedback": "Confirm pacing, pauses and demonstrations during human editorial review.", "severity": "warning"}
+    ]
+  }
+}

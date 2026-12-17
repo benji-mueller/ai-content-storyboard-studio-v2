@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" role="img" aria-labelledby="title desc">
+  <title id="title">Definition of done for substantial milestones</title>
+  <desc id="desc">A substantial milestone is complete when implementation, verification, documentation, evidence and limitations are all addressed.</desc>
+  <style>text{font-family:sans-serif;fill:#102a43}.check{fill:#dcfce7;stroke:#15803d;stroke-width:2}.center{fill:#dbeafe;stroke:#2563eb;stroke-width:3}.line{stroke:#486581;stroke-width:3;fill:none}</style>
+  <rect width="1100" height="540" fill="#f8fafc"/><text x="40" y="45" font-size="28" font-weight="bold">Definition of done</text>
+  <ellipse class="center" cx="550" cy="275" rx="175" ry="72"/><text x="550" y="268" text-anchor="middle" font-size="24" font-weight="bold">Substantial</text><text x="550" y="300" text-anchor="middle" font-size="24" font-weight="bold">milestone</text>
+  <rect class="check" x="65" y="110" width="220" height="68" rx="10"/><text x="175" y="151" text-anchor="middle" font-size="19">Implementation</text><rect class="check" x="815" y="110" width="220" height="68" rx="10"/><text x="925" y="151" text-anchor="middle" font-size="19">Verification</text><rect class="check" x="65" y="390" width="220" height="68" rx="10"/><text x="175" y="431" text-anchor="middle" font-size="19">Documentation</text><rect class="check" x="815" y="390" width="220" height="68" rx="10"/><text x="925" y="431" text-anchor="middle" font-size="19">Limitations and evidence</text>
+  <path class="line" d="M285 144 420 225"/><path class="line" d="M815 144 680 225"/><path class="line" d="M285 424 420 325"/><path class="line" d="M815 424 680 325"/>
+  <text x="550" y="500" text-anchor="middle" font-size="18">The checklist is a review aid, not a substitute for task-specific acceptance criteria.</text>
+</svg>

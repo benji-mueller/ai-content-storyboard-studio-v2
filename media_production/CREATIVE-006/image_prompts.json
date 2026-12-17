@@ -1,0 +1,60 @@
+{
+  "project_id": "CREATIVE-006",
+  "input_record_sha256": "5a7e3ce395458c392d6358c543b2139dad46b81f213354c0b1f9c7089a9bcddd",
+  "prompts": [
+    {
+      "scene_number": 1,
+      "scene_title": "Introduction",
+      "duration_seconds": 8,
+      "shot_type": "medium_shot",
+      "visual_direction": "Presenter standing calmly in front of a bright, neutral background holding the Sony Alpha 7R III camera, smiling reassuringly towards the viewer.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 1: Introduction. Shot type: medium_shot. Duration: 8 seconds. Scene direction (preserve verbatim): Presenter standing calmly in front of a bright, neutral background holding the Sony Alpha 7R III camera, smiling reassuringly towards the viewer. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null
+    },
+    {
+      "scene_number": 2,
+      "scene_title": "Selecting Intelligent Auto Mode",
+      "duration_seconds": 10,
+      "shot_type": "close_up",
+      "visual_direction": "Close-up on the camera’s mode dial and lock release button. Presenter’s hand grips the dial, pressing the lock release and rotating it to Intelligent Auto mode.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 2: Selecting Intelligent Auto Mode. Shot type: close_up. Duration: 10 seconds. Scene direction (preserve verbatim): Close-up on the camera’s mode dial and lock release button. Presenter’s hand grips the dial, pressing the lock release and rotating it to Intelligent Auto mode. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null
+    },
+    {
+      "scene_number": 3,
+      "scene_title": "Composing the Image",
+      "duration_seconds": 10,
+      "shot_type": "over_the_shoulder",
+      "visual_direction": "Over the shoulder shot showing the camera’s viewfinder and monitor screen displaying a simple scene. Presenter frames the shot carefully.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 3: Composing the Image. Shot type: over_the_shoulder. Duration: 10 seconds. Scene direction (preserve verbatim): Over the shoulder shot showing the camera’s viewfinder and monitor screen displaying a simple scene. Presenter frames the shot carefully. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null
+    },
+    {
+      "scene_number": 4,
+      "scene_title": "Adjusting Zoom",
+      "duration_seconds": 8,
+      "shot_type": "close_up",
+      "visual_direction": "Close-up on the lens zoom ring being gently rotated by the presenter’s fingers, widening or narrowing the view on the monitor.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 4: Adjusting Zoom. Shot type: close_up. Duration: 8 seconds. Scene direction (preserve verbatim): Close-up on the lens zoom ring being gently rotated by the presenter’s fingers, widening or narrowing the view on the monitor. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null
+    },
+    {
+      "scene_number": 5,
+      "scene_title": "Focusing",
+      "duration_seconds": 12,
+      "shot_type": "close_up",
+      "visual_direction": "Close-up on the presenter’s finger pressing the shutter button halfway. The focus indicator lights up on the monitor display.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 5: Focusing. Shot type: close_up. Duration: 12 seconds. Scene direction (preserve verbatim): Close-up on the presenter’s finger pressing the shutter button halfway. The focus indicator lights up on the monitor display. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null
+    },
+    {
+      "scene_number": 6,
+      "scene_title": "Taking the Photograph",
+      "duration_seconds": 12,
+      "shot_type": "medium_shot",
+      "visual_direction": "Presenter presses the shutter button fully, smiling gently as the camera takes the photo. The captured image briefly appears on the monitor.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 6: Taking the Photograph. Shot type: medium_shot. Duration: 12 seconds. Scene direction (preserve verbatim): Presenter presses the shutter button fully, smiling gently as the camera takes the photo. The captured image briefly appears on the monitor. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null
+    }
+  ]
+}

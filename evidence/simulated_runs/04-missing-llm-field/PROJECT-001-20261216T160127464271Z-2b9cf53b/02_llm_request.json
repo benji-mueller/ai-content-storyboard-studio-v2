@@ -1,0 +1,16 @@
+{
+  "model": "simulated-gpt-model",
+  "messages": [
+    {
+      "role": "system",
+      "content": "simulated system prompt"
+    },
+    {
+      "role": "user",
+      "content": "simulated user input"
+    }
+  ],
+  "response_format": {
+    "name": "StoryboardResponse"
+  }
+}

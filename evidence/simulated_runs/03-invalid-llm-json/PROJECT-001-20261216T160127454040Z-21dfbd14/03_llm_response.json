@@ -1,0 +1,5 @@
+{
+  "available": false,
+  "limitation": "The API call was attempted, but the SDK did not expose response content.",
+  "request_state": "api_call_attempted"
+}

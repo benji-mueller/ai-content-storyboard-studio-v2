@@ -1,0 +1,20 @@
+{
+  "status": "failed",
+  "project_id": null,
+  "started_at": "2026-12-16T16:01:27.451740Z",
+  "finished_at": "2026-12-16T16:01:27.452124Z",
+  "last_completed_stage": "none",
+  "request_state": "request_not_prepared",
+  "metrics": {
+    "requested_model": null,
+    "actual_returned_model": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null,
+    "openai_call_duration_seconds": null,
+    "notion_duplicate_check_duration_seconds": null,
+    "notion_delivery_duration_seconds": null,
+    "total_workflow_duration_seconds": 0.0003470419906079769
+  },
+  "error": "Input validation failed: 1 validation error for InputData\ncreative_brief.duration_seconds\n  Input should be a valid integer [type=int_type, input_value='60', input_type=str]\n    For further information visit <REDACTED_URL>"
+}

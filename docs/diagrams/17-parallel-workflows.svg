@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">Parallel development and documentation workflows</title>
+  <desc id="desc">Application development and documentation proceed as related parallel tracks and meet at review checkpoints.</desc>
+  <style>text{font-family:sans-serif;fill:#102a43}.track{fill:#fff;stroke:#829ab1;stroke-width:2}.dev{fill:#dbeafe;stroke:#2563eb;stroke-width:2}.doc{fill:#dcfce7;stroke:#15803d;stroke-width:2}.arrow{stroke:#486581;stroke-width:3;fill:none}.dash{stroke:#7c3aed;stroke-width:3;fill:none;stroke-dasharray:8 7}</style>
+  <rect width="1100" height="520" fill="#f8fafc"/><text x="40" y="45" font-size="28" font-weight="bold">Two parallel tracks</text>
+  <text x="70" y="100" font-size="22" font-weight="bold">Application development</text><text x="70" y="300" font-size="22" font-weight="bold">Documentation and learning</text>
+  <rect class="dev" x="70" y="125" width="210" height="70" rx="10"/><text x="175" y="167" text-anchor="middle" font-size="18">Implement</text>
+  <rect class="dev" x="400" y="125" width="210" height="70" rx="10"/><text x="505" y="167" text-anchor="middle" font-size="18">Test and integrate</text>
+  <rect class="dev" x="730" y="125" width="210" height="70" rx="10"/><text x="835" y="167" text-anchor="middle" font-size="18">Observe behavior</text>
+  <path class="arrow" d="M280 160h110"/><path class="arrow" d="m380 150 14 10-14 10" fill="#486581"/><path class="arrow" d="M610 160h110"/><path class="arrow" d="m710 150 14 10-14 10" fill="#486581"/>
+  <rect class="doc" x="70" y="325" width="210" height="70" rx="10"/><text x="175" y="367" text-anchor="middle" font-size="18">Record finding</text>
+  <rect class="doc" x="400" y="325" width="210" height="70" rx="10"/><text x="505" y="367" text-anchor="middle" font-size="18">Explain concept</text>
+  <rect class="doc" x="730" y="325" width="210" height="70" rx="10"/><text x="835" y="367" text-anchor="middle" font-size="18">Preserve evidence</text>
+  <path class="arrow" d="M280 360h110"/><path class="arrow" d="m380 350 14 10-14 10" fill="#486581"/><path class="arrow" d="M610 360h110"/><path class="arrow" d="m710 350 14 10-14 10" fill="#486581"/>
+  <path class="dash" d="M175 195v120"/><path class="dash" d="m165 305 10 14 10-14" fill="#7c3aed"/><path class="dash" d="M505 195v120"/><path class="dash" d="m495 305 10 14 10-14" fill="#7c3aed"/><path class="dash" d="M835 195v120"/><path class="dash" d="m825 305 10 14 10-14" fill="#7c3aed"/>
+  <text x="550" y="475" text-anchor="middle" font-size="18">Documentation informs later review; it does not replace independent verification.</text>
+</svg>

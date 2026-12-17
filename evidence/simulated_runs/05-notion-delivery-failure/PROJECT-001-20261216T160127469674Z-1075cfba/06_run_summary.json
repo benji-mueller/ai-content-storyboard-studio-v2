@@ -1,0 +1,20 @@
+{
+  "status": "failed",
+  "project_id": "PROJECT-001",
+  "started_at": "2026-12-16T16:01:27.469548Z",
+  "finished_at": "2026-12-16T16:01:27.475942Z",
+  "last_completed_stage": "final_output_validation",
+  "request_state": "response_received",
+  "metrics": {
+    "requested_model": "simulated-gpt-model",
+    "actual_returned_model": "simulated-gpt-model",
+    "input_tokens": 10,
+    "output_tokens": 20,
+    "total_tokens": 30,
+    "openai_call_duration_seconds": 2.125045284628868e-06,
+    "notion_duplicate_check_duration_seconds": 5.420297384262085e-07,
+    "notion_delivery_duration_seconds": 2.8540962375700474e-05,
+    "total_workflow_duration_seconds": 0.006363415974192321
+  },
+  "error": "Notion delivery failed: Simulated Notion delivery API failure"
+}

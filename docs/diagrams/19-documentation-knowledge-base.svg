@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">Project documentation knowledge base</title>
+  <desc id="desc">Observations, evidence, concepts, diagrams and future research connect to a central project knowledge base.</desc>
+  <style>text{font-family:sans-serif;fill:#102a43}.node{fill:#fff;stroke:#486581;stroke-width:2}.core{fill:#dbeafe;stroke:#2563eb;stroke-width:3}.line{stroke:#829ab1;stroke-width:3;fill:none}</style>
+  <rect width="1100" height="520" fill="#f8fafc"/><text x="40" y="45" font-size="28" font-weight="bold">A project knowledge base</text>
+  <ellipse class="core" cx="550" cy="270" rx="180" ry="72"/><text x="550" y="263" text-anchor="middle" font-size="22" font-weight="bold">Reusable project</text><text x="550" y="294" text-anchor="middle" font-size="20">knowledge base</text>
+  <rect class="node" x="70" y="100" width="220" height="68" rx="10"/><text x="180" y="140" text-anchor="middle" font-size="19">Observations</text><rect class="node" x="810" y="100" width="220" height="68" rx="10"/><text x="920" y="140" text-anchor="middle" font-size="19">Evidence</text><rect class="node" x="70" y="370" width="220" height="68" rx="10"/><text x="180" y="410" text-anchor="middle" font-size="19">Technical concepts</text><rect class="node" x="810" y="370" width="220" height="68" rx="10"/><text x="920" y="410" text-anchor="middle" font-size="19">Future research</text><rect class="node" x="440" y="95" width="220" height="68" rx="10"/><text x="550" y="135" text-anchor="middle" font-size="19">Illustrations</text>
+  <path class="line" d="M290 145 430 225"/><path class="line" d="M810 145 670 225"/><path class="line" d="M290 404 430 315"/><path class="line" d="M810 404 670 315"/><path class="line" d="M550 163v35"/>
+  <text x="550" y="485" text-anchor="middle" font-size="18">The links preserve context without turning documentation into a second application.</text>
+</svg>

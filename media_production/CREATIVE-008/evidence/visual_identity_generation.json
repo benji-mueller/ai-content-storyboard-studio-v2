@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "project_id": "CREATIVE-008",
+  "requested_model": "gpt-4.1-mini",
+  "actual_returned_model": "gpt-4.1-mini-2025-04-14",
+  "duration_seconds": 6.773,
+  "usage": {
+    "input_tokens": 1655,
+    "output_tokens": 341,
+    "total_tokens": 1996
+  },
+  "request_count": 1,
+  "creative_brief_sha256": "ac35fa963db5857ea9daa2054ca74c5505029f55571b8a3f33a62b409eb53af3",
+  "storyboard_sha256": "6ac9aaca77794f497daa7b616218dcea0e93de457f433d68bb189a19e4ec2fb2",
+  "prompt_count": 6,
+  "prompt_generation": "deterministic_after_identity_validation"
+}

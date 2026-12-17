@@ -1,0 +1,518 @@
+{
+  "scenario": "A_initial_failure_then_success",
+  "synthetic_data_notice": "All revision responses are synthetic offline test data, not actual LLM-generated responses.",
+  "source_record": "evidence/runs/CREATIVE-004-20261217T132423996769Z-44457352/01_input.json",
+  "historical_output_record": "evidence/runs/CREATIVE-004-20261217T132423996769Z-44457352/04_output_record.json",
+  "profile": {
+    "required_scene_count": 6,
+    "required_total_duration_seconds": 60,
+    "maximum_total_narration_words": 100,
+    "target_words_per_minute": "130",
+    "reserved_time_fraction": "0.20",
+    "maximum_correction_attempts": 2
+  },
+  "revision_call_count": 1,
+  "revision_requests_sent": [
+    {
+      "attempt_number": 1,
+      "source": {
+        "source_id": "SONY-001",
+        "source_title": "Sony Alpha 7R III Instruction Manual",
+        "source_reference": "47287794M.pdf",
+        "source_pages": "30 (GB)",
+        "source_content": "Select Intelligent Auto mode using the mode dial and its lock release button. Compose the image using the viewfinder or monitor. Adjust the zoom if a zoom lens is attached. Press the shutter button halfway to focus. When the focus indicator lights up, press the shutter button fully to take the photograph."
+      },
+      "creative_brief": {
+        "project_id": "CREATIVE-004",
+        "topic": "Taking your first photograph",
+        "target_audience": "Complete photography beginners with no technical knowledge",
+        "learning_objective": "Take a photograph using Intelligent Auto mode.",
+        "content_format": "video_tutorial",
+        "duration_seconds": 60,
+        "language": "English",
+        "tone": "Friendly, reassuring and accessible",
+        "visual_style": "Clean live-action product demonstration, bright neutral background, simple compositions and clear close-ups",
+        "additional_instructions": "PRODUCTION REQUIREMENTS\n\n1. Structure the storyboard into exactly six scenes:\n\n- Introduction\n- Selecting Intelligent Auto mode\n- Composing the image\n- Adjusting zoom, if a zoom lens is attached\n- Focusing\n- Taking the photograph\n\n2. Keep the total video duration at exactly 60 seconds.\n3. Keep total narration below or equal to 100 words.\n4. Target a calm speaking speed of approximately 130 words per minute, suitable for absolute beginners.\n5. For each scene, ensure that the narration can comfortably fit within its allocated duration. Allow additional time for pauses, demonstrations and visual comprehension.\n6. Use short, natural, spoken sentences. Avoid unnecessary introductions, repetition and technical jargon.\n7. Describe clear, physically filmable visual actions. Keep the presenter, camera and studio environment visually consistent across scenes.\n8. Keep on-screen text short and easy to read.\n9. Do not invent camera functionality, control positions, technical specifications or factual claims unsupported by the source.\n10. Preserve source quotations for instructional content and retain the existing human-review requirement.\n11. Ensure that each scene can serve as the foundation for an individual illustrated storyboard frame."
+      },
+      "previous_storyboard": {
+        "status": "success",
+        "title": "Taking Your First Photograph Using Intelligent Auto Mode",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "scene_title": "Introduction",
+            "duration_seconds": 8,
+            "shot_type": "medium_shot",
+            "visual_direction": "Presenter stands in front of a bright, neutral background holding the Sony Alpha 7R III camera, smiling gently at the viewer.",
+            "narration": "Today, we’ll learn how to take a photo with your Sony camera using Intelligent Auto mode. It’s simple and perfect for beginners.",
+            "on_screen_text": "Taking Your First Photo",
+            "source_quote": null
+          },
+          {
+            "scene_number": 2,
+            "scene_title": "Selecting Intelligent Auto Mode",
+            "duration_seconds": 10,
+            "shot_type": "close_up",
+            "visual_direction": "Close-up shot of the camera's mode dial. Hand presses the lock release button and turns the dial to Intelligent Auto mode.",
+            "narration": "First, select Intelligent Auto mode by turning the mode dial while pressing its lock release button.",
+            "on_screen_text": "Select Intelligent Auto Mode",
+            "source_quote": "Select Intelligent Auto mode using the mode dial and its lock release button."
+          },
+          {
+            "scene_number": 3,
+            "scene_title": "Composing the Image",
+            "duration_seconds": 10,
+            "shot_type": "medium_shot",
+            "visual_direction": "Presenter composes a photo by looking through the camera's electronic viewfinder, then switching to the rear monitor to frame the shot.",
+            "narration": "Next, compose your image using either the viewfinder or the monitor on the back of the camera.",
+            "on_screen_text": "Compose Your Image",
+            "source_quote": "Compose the image using the viewfinder or monitor."
+          },
+          {
+            "scene_number": 4,
+            "scene_title": "Adjusting the Zoom",
+            "duration_seconds": 10,
+            "shot_type": "close_up",
+            "visual_direction": "Close-up of hand adjusting the zoom ring on a zoom lens attached to the camera, zooming in and out smoothly.",
+            "narration": "If you have a zoom lens attached, adjust the zoom to get the framing you want.",
+            "on_screen_text": "Adjust Zoom (if zoom lens attached)",
+            "source_quote": "Adjust the zoom if a zoom lens is attached."
+          },
+          {
+            "scene_number": 5,
+            "scene_title": "Focusing",
+            "duration_seconds": 11,
+            "shot_type": "close_up",
+            "visual_direction": "Hand gently presses the shutter button halfway. The camera's focus indicator lights up on the display.",
+            "narration": "Press the shutter button halfway to focus. When the focus indicator lights up, you’re ready to take the photo.",
+            "on_screen_text": "Press Shutter Halfway to Focus",
+            "source_quote": "Press the shutter button halfway to focus. When the focus indicator lights up,"
+          },
+          {
+            "scene_number": 6,
+            "scene_title": "Taking the Photograph",
+            "duration_seconds": 11,
+            "shot_type": "close_up",
+            "visual_direction": "Hand presses the shutter button fully and the camera takes the photo. The screen shows a captured image briefly.",
+            "narration": "Finally, press the shutter button all the way down to capture your photograph.",
+            "on_screen_text": "Press Shutter Fully to Take Photo",
+            "source_quote": "press the shutter button fully to take the photograph."
+          }
+        ],
+        "warnings": []
+      },
+      "validation_feedback": {
+        "passed": false,
+        "violations": [
+          {
+            "rule_id": "PROD-NARRATION-TOTAL-001",
+            "scene_number": null,
+            "expected": {
+              "maximum_total_narration_words": 100
+            },
+            "actual": {
+              "total_narration_words": 103
+            },
+            "message": "Narration contains 103 words; the maximum is 100.",
+            "corrective_feedback": "Reduce total narration to 100 words or fewer while preserving the learning objective and factual meaning.",
+            "severity": "error"
+          },
+          {
+            "rule_id": "PROD-NARRATION-SCENE-001",
+            "scene_number": 1,
+            "expected": {
+              "maximum_words": 13
+            },
+            "actual": {
+              "word_count": 22,
+              "duration_seconds": 8
+            },
+            "message": "Scene 1 contains 22 narration words but its deterministic budget is 13.",
+            "corrective_feedback": "Shorten scene 1 narration to 13 words or fewer while preserving the learning objective and source-grounded meaning.",
+            "severity": "error"
+          }
+        ],
+        "warnings": [
+          {
+            "rule_id": "PROD-ESTIMATE-001",
+            "scene_number": null,
+            "expected": {
+              "duration_status": "estimated"
+            },
+            "actual": {
+              "target_words_per_minute": "130",
+              "reserved_time_fraction": "0.20"
+            },
+            "message": "Narration timing is estimated from word count; it is not measured speech duration.",
+            "corrective_feedback": "Confirm pacing, pauses and demonstrations during human editorial review.",
+            "severity": "warning"
+          }
+        ]
+      }
+    }
+  ],
+  "controller_result": {
+    "accepted": true,
+    "final_storyboard": {
+      "status": "success",
+      "title": "Taking Your First Photograph Using Intelligent Auto Mode",
+      "scenes": [
+        {
+          "scene_number": 1,
+          "scene_title": "Introduction",
+          "duration_seconds": 8,
+          "shot_type": "medium_shot",
+          "visual_direction": "Presenter stands in front of a bright, neutral background holding the Sony Alpha 7R III camera, smiling gently at the viewer.",
+          "narration": "Synthetic revision keeps this camera step clear.",
+          "on_screen_text": "Taking Your First Photo",
+          "source_quote": null
+        },
+        {
+          "scene_number": 2,
+          "scene_title": "Selecting Intelligent Auto Mode",
+          "duration_seconds": 10,
+          "shot_type": "close_up",
+          "visual_direction": "Close-up shot of the camera's mode dial. Hand presses the lock release button and turns the dial to Intelligent Auto mode.",
+          "narration": "Synthetic revision keeps this camera step clear.",
+          "on_screen_text": "Select Intelligent Auto Mode",
+          "source_quote": "Select Intelligent Auto mode using the mode dial and its lock release button."
+        },
+        {
+          "scene_number": 3,
+          "scene_title": "Composing the Image",
+          "duration_seconds": 10,
+          "shot_type": "medium_shot",
+          "visual_direction": "Presenter composes a photo by looking through the camera's electronic viewfinder, then switching to the rear monitor to frame the shot.",
+          "narration": "Synthetic revision keeps this camera step clear.",
+          "on_screen_text": "Compose Your Image",
+          "source_quote": "Compose the image using the viewfinder or monitor."
+        },
+        {
+          "scene_number": 4,
+          "scene_title": "Adjusting the Zoom",
+          "duration_seconds": 10,
+          "shot_type": "close_up",
+          "visual_direction": "Close-up of hand adjusting the zoom ring on a zoom lens attached to the camera, zooming in and out smoothly.",
+          "narration": "Synthetic revision keeps this camera step clear.",
+          "on_screen_text": "Adjust Zoom (if zoom lens attached)",
+          "source_quote": "Adjust the zoom if a zoom lens is attached."
+        },
+        {
+          "scene_number": 5,
+          "scene_title": "Focusing",
+          "duration_seconds": 11,
+          "shot_type": "close_up",
+          "visual_direction": "Hand gently presses the shutter button halfway. The camera's focus indicator lights up on the display.",
+          "narration": "Synthetic revision keeps this camera step clear.",
+          "on_screen_text": "Press Shutter Halfway to Focus",
+          "source_quote": "Press the shutter button halfway to focus. When the focus indicator lights up,"
+        },
+        {
+          "scene_number": 6,
+          "scene_title": "Taking the Photograph",
+          "duration_seconds": 11,
+          "shot_type": "close_up",
+          "visual_direction": "Hand presses the shutter button fully and the camera takes the photo. The screen shows a captured image briefly.",
+          "narration": "Synthetic revision keeps this camera step clear.",
+          "on_screen_text": "Press Shutter Fully to Take Photo",
+          "source_quote": "press the shutter button fully to take the photograph."
+        }
+      ],
+      "warnings": []
+    },
+    "attempts": [
+      {
+        "attempt_number": 0,
+        "generated_storyboard": {
+          "status": "success",
+          "title": "Taking Your First Photograph Using Intelligent Auto Mode",
+          "scenes": [
+            {
+              "scene_number": 1,
+              "scene_title": "Introduction",
+              "duration_seconds": 8,
+              "shot_type": "medium_shot",
+              "visual_direction": "Presenter stands in front of a bright, neutral background holding the Sony Alpha 7R III camera, smiling gently at the viewer.",
+              "narration": "Today, we’ll learn how to take a photo with your Sony camera using Intelligent Auto mode. It’s simple and perfect for beginners.",
+              "on_screen_text": "Taking Your First Photo",
+              "source_quote": null
+            },
+            {
+              "scene_number": 2,
+              "scene_title": "Selecting Intelligent Auto Mode",
+              "duration_seconds": 10,
+              "shot_type": "close_up",
+              "visual_direction": "Close-up shot of the camera's mode dial. Hand presses the lock release button and turns the dial to Intelligent Auto mode.",
+              "narration": "First, select Intelligent Auto mode by turning the mode dial while pressing its lock release button.",
+              "on_screen_text": "Select Intelligent Auto Mode",
+              "source_quote": "Select Intelligent Auto mode using the mode dial and its lock release button."
+            },
+            {
+              "scene_number": 3,
+              "scene_title": "Composing the Image",
+              "duration_seconds": 10,
+              "shot_type": "medium_shot",
+              "visual_direction": "Presenter composes a photo by looking through the camera's electronic viewfinder, then switching to the rear monitor to frame the shot.",
+              "narration": "Next, compose your image using either the viewfinder or the monitor on the back of the camera.",
+              "on_screen_text": "Compose Your Image",
+              "source_quote": "Compose the image using the viewfinder or monitor."
+            },
+            {
+              "scene_number": 4,
+              "scene_title": "Adjusting the Zoom",
+              "duration_seconds": 10,
+              "shot_type": "close_up",
+              "visual_direction": "Close-up of hand adjusting the zoom ring on a zoom lens attached to the camera, zooming in and out smoothly.",
+              "narration": "If you have a zoom lens attached, adjust the zoom to get the framing you want.",
+              "on_screen_text": "Adjust Zoom (if zoom lens attached)",
+              "source_quote": "Adjust the zoom if a zoom lens is attached."
+            },
+            {
+              "scene_number": 5,
+              "scene_title": "Focusing",
+              "duration_seconds": 11,
+              "shot_type": "close_up",
+              "visual_direction": "Hand gently presses the shutter button halfway. The camera's focus indicator lights up on the display.",
+              "narration": "Press the shutter button halfway to focus. When the focus indicator lights up, you’re ready to take the photo.",
+              "on_screen_text": "Press Shutter Halfway to Focus",
+              "source_quote": "Press the shutter button halfway to focus. When the focus indicator lights up,"
+            },
+            {
+              "scene_number": 6,
+              "scene_title": "Taking the Photograph",
+              "duration_seconds": 11,
+              "shot_type": "close_up",
+              "visual_direction": "Hand presses the shutter button fully and the camera takes the photo. The screen shows a captured image briefly.",
+              "narration": "Finally, press the shutter button all the way down to capture your photograph.",
+              "on_screen_text": "Press Shutter Fully to Take Photo",
+              "source_quote": "press the shutter button fully to take the photograph."
+            }
+          ],
+          "warnings": []
+        },
+        "structural_validation": {
+          "status": "passed",
+          "error": null
+        },
+        "production_validation": {
+          "passed": false,
+          "violations": [
+            {
+              "rule_id": "PROD-NARRATION-TOTAL-001",
+              "scene_number": null,
+              "expected": {
+                "maximum_total_narration_words": 100
+              },
+              "actual": {
+                "total_narration_words": 103
+              },
+              "message": "Narration contains 103 words; the maximum is 100.",
+              "corrective_feedback": "Reduce total narration to 100 words or fewer while preserving the learning objective and factual meaning.",
+              "severity": "error"
+            },
+            {
+              "rule_id": "PROD-NARRATION-SCENE-001",
+              "scene_number": 1,
+              "expected": {
+                "maximum_words": 13
+              },
+              "actual": {
+                "word_count": 22,
+                "duration_seconds": 8
+              },
+              "message": "Scene 1 contains 22 narration words but its deterministic budget is 13.",
+              "corrective_feedback": "Shorten scene 1 narration to 13 words or fewer while preserving the learning objective and source-grounded meaning.",
+              "severity": "error"
+            }
+          ],
+          "warnings": [
+            {
+              "rule_id": "PROD-ESTIMATE-001",
+              "scene_number": null,
+              "expected": {
+                "duration_status": "estimated"
+              },
+              "actual": {
+                "target_words_per_minute": "130",
+                "reserved_time_fraction": "0.20"
+              },
+              "message": "Narration timing is estimated from word count; it is not measured speech duration.",
+              "corrective_feedback": "Confirm pacing, pauses and demonstrations during human editorial review.",
+              "severity": "warning"
+            }
+          ]
+        },
+        "corrective_feedback": {
+          "passed": false,
+          "violations": [
+            {
+              "rule_id": "PROD-NARRATION-TOTAL-001",
+              "scene_number": null,
+              "expected": {
+                "maximum_total_narration_words": 100
+              },
+              "actual": {
+                "total_narration_words": 103
+              },
+              "message": "Narration contains 103 words; the maximum is 100.",
+              "corrective_feedback": "Reduce total narration to 100 words or fewer while preserving the learning objective and factual meaning.",
+              "severity": "error"
+            },
+            {
+              "rule_id": "PROD-NARRATION-SCENE-001",
+              "scene_number": 1,
+              "expected": {
+                "maximum_words": 13
+              },
+              "actual": {
+                "word_count": 22,
+                "duration_seconds": 8
+              },
+              "message": "Scene 1 contains 22 narration words but its deterministic budget is 13.",
+              "corrective_feedback": "Shorten scene 1 narration to 13 words or fewer while preserving the learning objective and source-grounded meaning.",
+              "severity": "error"
+            }
+          ],
+          "warnings": [
+            {
+              "rule_id": "PROD-ESTIMATE-001",
+              "scene_number": null,
+              "expected": {
+                "duration_status": "estimated"
+              },
+              "actual": {
+                "target_words_per_minute": "130",
+                "reserved_time_fraction": "0.20"
+              },
+              "message": "Narration timing is estimated from word count; it is not measured speech duration.",
+              "corrective_feedback": "Confirm pacing, pauses and demonstrations during human editorial review.",
+              "severity": "warning"
+            }
+          ]
+        },
+        "accepted": false,
+        "termination_reason": null,
+        "revision_error": null
+      },
+      {
+        "attempt_number": 1,
+        "generated_storyboard": {
+          "status": "success",
+          "title": "Taking Your First Photograph Using Intelligent Auto Mode",
+          "scenes": [
+            {
+              "scene_number": 1,
+              "scene_title": "Introduction",
+              "duration_seconds": 8,
+              "shot_type": "medium_shot",
+              "visual_direction": "Presenter stands in front of a bright, neutral background holding the Sony Alpha 7R III camera, smiling gently at the viewer.",
+              "narration": "Synthetic revision keeps this camera step clear.",
+              "on_screen_text": "Taking Your First Photo",
+              "source_quote": null
+            },
+            {
+              "scene_number": 2,
+              "scene_title": "Selecting Intelligent Auto Mode",
+              "duration_seconds": 10,
+              "shot_type": "close_up",
+              "visual_direction": "Close-up shot of the camera's mode dial. Hand presses the lock release button and turns the dial to Intelligent Auto mode.",
+              "narration": "Synthetic revision keeps this camera step clear.",
+              "on_screen_text": "Select Intelligent Auto Mode",
+              "source_quote": "Select Intelligent Auto mode using the mode dial and its lock release button."
+            },
+            {
+              "scene_number": 3,
+              "scene_title": "Composing the Image",
+              "duration_seconds": 10,
+              "shot_type": "medium_shot",
+              "visual_direction": "Presenter composes a photo by looking through the camera's electronic viewfinder, then switching to the rear monitor to frame the shot.",
+              "narration": "Synthetic revision keeps this camera step clear.",
+              "on_screen_text": "Compose Your Image",
+              "source_quote": "Compose the image using the viewfinder or monitor."
+            },
+            {
+              "scene_number": 4,
+              "scene_title": "Adjusting the Zoom",
+              "duration_seconds": 10,
+              "shot_type": "close_up",
+              "visual_direction": "Close-up of hand adjusting the zoom ring on a zoom lens attached to the camera, zooming in and out smoothly.",
+              "narration": "Synthetic revision keeps this camera step clear.",
+              "on_screen_text": "Adjust Zoom (if zoom lens attached)",
+              "source_quote": "Adjust the zoom if a zoom lens is attached."
+            },
+            {
+              "scene_number": 5,
+              "scene_title": "Focusing",
+              "duration_seconds": 11,
+              "shot_type": "close_up",
+              "visual_direction": "Hand gently presses the shutter button halfway. The camera's focus indicator lights up on the display.",
+              "narration": "Synthetic revision keeps this camera step clear.",
+              "on_screen_text": "Press Shutter Halfway to Focus",
+              "source_quote": "Press the shutter button halfway to focus. When the focus indicator lights up,"
+            },
+            {
+              "scene_number": 6,
+              "scene_title": "Taking the Photograph",
+              "duration_seconds": 11,
+              "shot_type": "close_up",
+              "visual_direction": "Hand presses the shutter button fully and the camera takes the photo. The screen shows a captured image briefly.",
+              "narration": "Synthetic revision keeps this camera step clear.",
+              "on_screen_text": "Press Shutter Fully to Take Photo",
+              "source_quote": "press the shutter button fully to take the photograph."
+            }
+          ],
+          "warnings": []
+        },
+        "structural_validation": {
+          "status": "passed",
+          "error": null
+        },
+        "production_validation": {
+          "passed": true,
+          "violations": [],
+          "warnings": [
+            {
+              "rule_id": "PROD-ESTIMATE-001",
+              "scene_number": null,
+              "expected": {
+                "duration_status": "estimated"
+              },
+              "actual": {
+                "target_words_per_minute": "130",
+                "reserved_time_fraction": "0.20"
+              },
+              "message": "Narration timing is estimated from word count; it is not measured speech duration.",
+              "corrective_feedback": "Confirm pacing, pauses and demonstrations during human editorial review.",
+              "severity": "warning"
+            }
+          ]
+        },
+        "corrective_feedback": {
+          "passed": true,
+          "violations": [],
+          "warnings": [
+            {
+              "rule_id": "PROD-ESTIMATE-001",
+              "scene_number": null,
+              "expected": {
+                "duration_status": "estimated"
+              },
+              "actual": {
+                "target_words_per_minute": "130",
+                "reserved_time_fraction": "0.20"
+              },
+              "message": "Narration timing is estimated from word count; it is not measured speech duration.",
+              "corrective_feedback": "Confirm pacing, pauses and demonstrations during human editorial review.",
+              "severity": "warning"
+            }
+          ]
+        },
+        "accepted": true,
+        "termination_reason": "accepted_after_correction",
+        "revision_error": null
+      }
+    ],
+    "correction_attempts_used": 1,
+    "termination_reason": "accepted_after_correction"
+  }
+}

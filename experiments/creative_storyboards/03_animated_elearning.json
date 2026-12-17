@@ -1,0 +1,20 @@
+{
+  "source": {
+    "source_id": "SONY-001",
+    "source_title": "Sony Alpha 7R III Instruction Manual",
+    "source_reference": "47287794M.pdf",
+    "source_pages": "30 (GB)",
+    "source_content": "Select Intelligent Auto mode using the mode dial and its lock release button. Compose the image using the viewfinder or monitor. Adjust the zoom if a zoom lens is attached. Press the shutter button halfway to focus. When the focus indicator lights up, press the shutter button fully to take the photograph."
+  },
+  "creative_brief": {
+    "project_id": "CREATIVE-003",
+    "topic": "From framing to capturing your first photograph",
+    "target_audience": "Media students aged 16 to 20",
+    "learning_objective": "Understand and demonstrate the sequence of taking a photograph in Intelligent Auto mode.",
+    "content_format": "video_tutorial",
+    "duration_seconds": 90,
+    "language": "English",
+    "tone": "Engaging, concise and educational",
+    "visual_style": "Minimalist 2D educational animation, simplified camera illustrations, animated arrows and visual step-by-step explanations"
+  }
+}

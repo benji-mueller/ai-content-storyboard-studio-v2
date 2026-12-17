@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+  <title id="title">File existence versus Markdown link verification</title>
+  <desc id="desc">A target file can exist while the Markdown link that names it is malformed. File existence and Markdown syntax are separate checks.</desc>
+  <style>
+    text { font-family: sans-serif; fill: #102a43; }
+    .ok { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+    .warn { fill: #fee2e2; stroke: #b91c1c; stroke-width: 2; }
+    .neutral { fill: #ffffff; stroke: #829ab1; stroke-width: 2; }
+  </style>
+  <rect width="1100" height="500" fill="#f8fafc"/>
+  <text x="40" y="45" font-size="28" font-weight="bold">Two different verification questions</text>
+  <rect class="neutral" x="60" y="105" width="310" height="100" rx="12"/>
+  <text x="215" y="145" text-anchor="middle" font-size="20" font-weight="bold">Target path</text>
+  <text x="215" y="178" text-anchor="middle" font-size="18">FUTURE_DEVELOPMENT.md</text>
+  <path d="M370 155h120" stroke="#486581" stroke-width="3" fill="none"/>
+  <path d="m480 145 14 10-14 10" fill="#486581"/>
+  <rect class="ok" x="500" y="105" width="250" height="100" rx="12"/>
+  <text x="625" y="145" text-anchor="middle" font-size="20" font-weight="bold">File exists</text>
+  <text x="625" y="178" text-anchor="middle" font-size="17">Target check passes</text>
+
+  <rect class="neutral" x="60" y="275" width="430" height="105" rx="12"/>
+  <text x="275" y="315" text-anchor="middle" font-size="19" font-weight="bold">Markdown source</text>
+  <text x="275" y="350" text-anchor="middle" font-size="17">[label[placeholder](target)</text>
+  <path d="M490 327h90" stroke="#b91c1c" stroke-width="3" fill="none"/>
+  <path d="m570 317 14 10-14 10" fill="#b91c1c"/>
+  <rect class="warn" x="590" y="275" width="360" height="105" rx="12"/>
+  <text x="770" y="315" text-anchor="middle" font-size="20" font-weight="bold">Malformed link syntax</text>
+  <text x="770" y="350" text-anchor="middle" font-size="17">Link check may fail</text>
+  <text x="550" y="445" text-anchor="middle" font-size="18">A file-existence check does not establish that Markdown link syntax is correct.</text>
+  <text x="550" y="472" text-anchor="middle" font-size="16">This illustrates the distinction without assuming how an earlier checker was implemented.</text>
+</svg>

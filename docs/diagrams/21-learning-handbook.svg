@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 500" role="img" aria-labelledby="title desc">
+  <title id="title">Personal learning handbook and research foundation</title>
+  <desc id="desc">Project work is layered into a personal learning handbook, a reusable engineering reference and a research foundation.</desc>
+  <style>text{font-family:sans-serif;fill:#102a43}.layer{stroke-width:2}.one{fill:#dbeafe;stroke:#2563eb}.two{fill:#dcfce7;stroke:#15803d}.three{fill:#fef3c7;stroke:#b45309}</style>
+  <rect width="1050" height="500" fill="#f8fafc"/><text x="40" y="45" font-size="28" font-weight="bold">From project notes to reusable knowledge</text>
+  <path class="layer one" d="M160 350h730l-95 75H255z"/><text x="525" y="395" text-anchor="middle" font-size="22" font-weight="bold">Research foundation</text>
+  <path class="layer two" d="M225 250h600l-80 70H305z"/><text x="525" y="292" text-anchor="middle" font-size="21" font-weight="bold">Reusable engineering reference</text>
+  <path class="layer three" d="M290 150h470l-65 70H355z"/><text x="525" y="193" text-anchor="middle" font-size="20" font-weight="bold">Personal learning handbook</text>
+  <text x="525" y="470" text-anchor="middle" font-size="18">The layers preserve context, methods and open questions for future work.</text>
+</svg>

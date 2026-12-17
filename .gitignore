@@ -1,0 +1,55 @@
+
+# API credentials and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing and development cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# macOS system files
+.DS_Store
+
+# Local editor settings
+.vscode/
+
+# Logs
+*.log
+
+# Original source documents
+*.pdf
+
+# Local incoming media and system metadata
+media_production/**/incoming/
+
+# Private destination and live-run evidence
+evidence/*notion*.json
+evidence/*notion*.webp
+evidence/runs/*/
+evidence/runs/*/*
+!evidence/runs/CREATIVE-006-20261217T154401825860Z-f4bc8716/
+!evidence/runs/CREATIVE-006-20261217T154401825860Z-f4bc8716/04_output_record.json
+!evidence/runs/CREATIVE-008-20261217T174258998695Z-b5d67d0e/
+!evidence/runs/CREATIVE-008-20261217T174258998695Z-b5d67d0e/04_output_record.json
+evidence/**/05_notion_response.json
+media_production/**/evidence/pipeline_summary.json
+
+# Superseded exports and personal archives
+media_production/CREATIVE-008/exports/storyboard.html
+*.zip
+*.ipynb
+notebooks/
+learning_notebook/

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+  <title id="title">Incorrect and corrected non-mutation test</title>
+  <desc id="desc">The defective test compares an untouched original input dictionary with itself. The corrected test snapshots the actual validated input model and response model before final output construction.</desc>
+  <style>
+    text { font-family: sans-serif; fill: #102a43; }
+    .panel { stroke-width: 2; }
+    .bad { fill: #fee2e2; stroke: #b91c1c; }
+    .good { fill: #dcfce7; stroke: #15803d; }
+    .step { fill: #ffffff; stroke: #829ab1; stroke-width: 2; }
+    .arrow-bad { stroke: #b91c1c; }
+    .arrow-good { stroke: #15803d; }
+  </style>
+  <rect width="1200" height="590" fill="#f8fafc"/>
+  <text x="40" y="42" font-size="28" font-weight="bold">Non-mutation test correction</text>
+
+  <rect class="panel bad" x="40" y="72" width="530" height="455" rx="14"/>
+  <text x="70" y="112" font-size="22" font-weight="bold">Original — misleading</text>
+  <rect class="step" x="95" y="140" width="420" height="58" rx="9"/>
+  <text x="305" y="176" text-anchor="middle" font-size="18">Dictionary A: original input</text>
+  <path class="arrow-bad" d="M305 198v34" fill="none" stroke-width="3"/>
+  <path class="arrow-bad" d="m295 224 10 14 10-14" fill="#b91c1c"/>
+  <rect class="step" x="95" y="238" width="420" height="58" rx="9"/>
+  <text x="305" y="274" text-anchor="middle" font-size="18">Snapshot A</text>
+  <path class="arrow-bad" d="M305 296v34" fill="none" stroke-width="3"/>
+  <path class="arrow-bad" d="m295 322 10 14 10-14" fill="#b91c1c"/>
+  <rect class="step" x="95" y="336" width="420" height="58" rx="9"/>
+  <text x="305" y="372" text-anchor="middle" font-size="18">Process B: InputData model</text>
+  <path class="arrow-bad" d="M305 394v34" fill="none" stroke-width="3"/>
+  <path class="arrow-bad" d="m295 420 10 14 10-14" fill="#b91c1c"/>
+  <rect class="step" x="95" y="434" width="420" height="58" rx="9"/>
+  <text x="305" y="470" text-anchor="middle" font-size="18">Compare A — never processed</text>
+
+  <rect class="panel good" x="630" y="72" width="530" height="455" rx="14"/>
+  <text x="660" y="112" font-size="22" font-weight="bold">Corrected — meaningful</text>
+  <rect class="step" x="685" y="140" width="420" height="58" rx="9"/>
+  <text x="895" y="176" text-anchor="middle" font-size="18">Response dictionary: original LLM data</text>
+  <path class="arrow-good" d="M895 198v34" fill="none" stroke-width="3"/>
+  <path class="arrow-good" d="m885 224 10 14 10-14" fill="#15803d"/>
+  <rect class="step" x="685" y="238" width="420" height="58" rx="9"/>
+  <text x="895" y="274" text-anchor="middle" font-size="18">StoryboardResponse model</text>
+  <path class="arrow-good" d="M895 296v34" fill="none" stroke-width="3"/>
+  <path class="arrow-good" d="m885 322 10 14 10-14" fill="#15803d"/>
+  <rect class="step" x="685" y="336" width="420" height="58" rx="9"/>
+  <text x="895" y="372" text-anchor="middle" font-size="18">Input model B snapshot: model_dump()</text>
+  <path class="arrow-good" d="M895 394v34" fill="none" stroke-width="3"/>
+  <path class="arrow-good" d="m885 420 10 14 10-14" fill="#15803d"/>
+  <rect class="step" x="685" y="434" width="420" height="58" rx="9"/>
+  <text x="895" y="470" text-anchor="middle" font-size="18">Build output, then compare B and response</text>
+  <text x="600" y="565" text-anchor="middle" font-size="17">The snapshot is taken after contextual validation and checks final-output construction.</text>
+</svg>

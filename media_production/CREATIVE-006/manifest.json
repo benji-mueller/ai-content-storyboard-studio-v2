@@ -1,0 +1,78 @@
+{
+  "project_id": "CREATIVE-006",
+  "storyboard_sha256": "5a7e3ce395458c392d6358c543b2139dad46b81f213354c0b1f9c7089a9bcddd",
+  "assets": [
+    {
+      "scene_number": 1,
+      "path": "assets/scene_001.png",
+      "provider": "external",
+      "provenance": "Externally generated ChatGPT illustration extracted from approved composite; not generated from the deterministic prompt.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 1: Introduction. Shot type: medium_shot. Duration: 8 seconds. Scene direction (preserve verbatim): Presenter standing calmly in front of a bright, neutral background holding the Sony Alpha 7R III camera, smiling reassuringly towards the viewer. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null,
+      "sha256": "5cc5b528496ee39c1a2242cd3248c66f98060ab0c91e20bcdde91dcde539d2d7",
+      "width": 576,
+      "height": 324,
+      "mime_type": "image/png"
+    },
+    {
+      "scene_number": 2,
+      "path": "assets/scene_002.png",
+      "provider": "external",
+      "provenance": "Externally generated ChatGPT illustration extracted from approved composite; not generated from the deterministic prompt.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 2: Selecting Intelligent Auto Mode. Shot type: close_up. Duration: 10 seconds. Scene direction (preserve verbatim): Close-up on the camera’s mode dial and lock release button. Presenter’s hand grips the dial, pressing the lock release and rotating it to Intelligent Auto mode. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null,
+      "sha256": "e97ec221dd1f2a7bdf8001541b16984ff6cb83c457acae5a1211eaa26690cb1e",
+      "width": 576,
+      "height": 324,
+      "mime_type": "image/png"
+    },
+    {
+      "scene_number": 3,
+      "path": "assets/scene_003.png",
+      "provider": "external",
+      "provenance": "Externally generated ChatGPT illustration extracted from approved composite; not generated from the deterministic prompt.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 3: Composing the Image. Shot type: over_the_shoulder. Duration: 10 seconds. Scene direction (preserve verbatim): Over the shoulder shot showing the camera’s viewfinder and monitor screen displaying a simple scene. Presenter frames the shot carefully. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null,
+      "sha256": "a4d68aa20fc8386e1a5ea51939d8f74aa996fb6b854635ef22c766169db091ef",
+      "width": 576,
+      "height": 324,
+      "mime_type": "image/png"
+    },
+    {
+      "scene_number": 4,
+      "path": "assets/scene_004.png",
+      "provider": "external",
+      "provenance": "Externally generated ChatGPT illustration extracted from approved composite; not generated from the deterministic prompt.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 4: Adjusting Zoom. Shot type: close_up. Duration: 8 seconds. Scene direction (preserve verbatim): Close-up on the lens zoom ring being gently rotated by the presenter’s fingers, widening or narrowing the view on the monitor. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null,
+      "sha256": "bb6649ab9491e9f8cbdb1bb5d394ccad30830185bdee80a86af0ee8d3b7fee4b",
+      "width": 576,
+      "height": 324,
+      "mime_type": "image/png"
+    },
+    {
+      "scene_number": 5,
+      "path": "assets/scene_005.png",
+      "provider": "external",
+      "provenance": "Externally generated ChatGPT illustration extracted from approved composite; not generated from the deterministic prompt.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 5: Focusing. Shot type: close_up. Duration: 12 seconds. Scene direction (preserve verbatim): Close-up on the presenter’s finger pressing the shutter button halfway. The focus indicator lights up on the monitor display. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null,
+      "sha256": "b91124f15224d5db7ba2fea9a0ec054a687356ce603e1fdf69feae43fdbf3668",
+      "width": 576,
+      "height": 324,
+      "mime_type": "image/png"
+    },
+    {
+      "scene_number": 6,
+      "path": "assets/scene_006.png",
+      "provider": "external",
+      "provenance": "Externally generated ChatGPT illustration extracted from approved composite; not generated from the deterministic prompt.",
+      "planned_prompt": "Illustration style: professional black-and-white graphite pencil illustration. Presenter: consistent friendly adult female presenter with tied-back hair; friendly adult female presenter with tied-back hair; simple collared studio clothing, consistent across scenes. Camera: Sony Alpha 7R III with zoom lens. Environment: bright minimalist studio. Lighting: bright, soft, even studio lighting. Colour palette: black, white, graphite grey. Aspect ratio: 16:9. Continuity: preserve the same female presenter, tied-back hair and collared clothing across scenes; preserve the Sony Alpha 7R III and zoom-lens appearance across scenes; preserve the bright minimalist studio, lighting direction and monochrome palette; change only the scene action, framing and composition required by the storyboard. Do not include: no embedded captions; no embedded narration; no borders; no storyboard labels; no other text. Scene 6: Taking the Photograph. Shot type: medium_shot. Duration: 12 seconds. Scene direction (preserve verbatim): Presenter presses the shutter button fully, smiling gently as the camera takes the photo. The captured image briefly appears on the monitor. Create one clean individual illustration for this scene, with no embedded captions, narration, borders or storyboard labels. Do not add text.",
+      "generation_prompt": null,
+      "sha256": "dff2ecce5c154d15837162dfac1681a2984f545b78608e470372c12c452b3e6d",
+      "width": 576,
+      "height": 324,
+      "mime_type": "image/png"
+    }
+  ]
+}

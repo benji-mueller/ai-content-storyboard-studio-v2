@@ -1,0 +1,60 @@
+{
+  "project_id": "CREATIVE-006",
+  "recorded_at": "2026-12-17T16:18:31Z",
+  "source_composite": {
+    "requested_name": "original_storyboard.webp",
+    "actual_path": "incoming/original_storyboard.web",
+    "file_signature": "PNG",
+    "sha256": "2eff2724dc36066a8a066ad76f70ab2f1db884cc1a96d4bdb39b5bb121707db2",
+    "dimensions": [1536, 1024],
+    "preserved_unchanged": true,
+    "note": "The supplied file has a .web extension but is a valid PNG by file signature."
+  },
+  "extraction": {
+    "layout": "three columns by two rows",
+    "crop_coordinate_convention": "Pillow left, upper, right, lower; right and lower bounds exclusive",
+    "crop_coordinates": {
+      "1": [13, 14, 503, 330],
+      "2": [521, 14, 1015, 330],
+      "3": [1033, 14, 1523, 330],
+      "4": [13, 508, 503, 822],
+      "5": [521, 508, 1015, 822],
+      "6": [1033, 508, 1523, 822]
+    },
+    "normalization": {
+      "method": "crop artwork interior, convert to RGB, scale proportionally to fit a 576x324 canvas, center on neutral white padding, save as PNG",
+      "canvas_dimensions": [576, 324],
+      "aspect_ratio": "16:9",
+      "distortion": false,
+      "artwork_removed": false,
+      "caption_sections_excluded": true
+    }
+  },
+  "assets": [
+    {"scene_number": 1, "path": "assets/scene_001.png", "sha256": "5cc5b528496ee39c1a2242cd3248c66f98060ab0c91e20bcdde91dcde539d2d7", "dimensions": [576, 324], "mime_type": "image/png"},
+    {"scene_number": 2, "path": "assets/scene_002.png", "sha256": "e97ec221dd1f2a7bdf8001541b16984ff6cb83c457acae5a1211eaa26690cb1e", "dimensions": [576, 324], "mime_type": "image/png"},
+    {"scene_number": 3, "path": "assets/scene_003.png", "sha256": "a4d68aa20fc8386e1a5ea51939d8f74aa996fb6b854635ef22c766169db091ef", "dimensions": [576, 324], "mime_type": "image/png"},
+    {"scene_number": 4, "path": "assets/scene_004.png", "sha256": "bb6649ab9491e9f8cbdb1bb5d394ccad30830185bdee80a86af0ee8d3b7fee4b", "dimensions": [576, 324], "mime_type": "image/png"},
+    {"scene_number": 5, "path": "assets/scene_005.png", "sha256": "b91124f15224d5db7ba2fea9a0ec054a687356ce603e1fdf69feae43fdbf3668", "dimensions": [576, 324], "mime_type": "image/png"},
+    {"scene_number": 6, "path": "assets/scene_006.png", "sha256": "dff2ecce5c154d15837162dfac1681a2984f545b78608e470372c12c452b3e6d", "dimensions": [576, 324], "mime_type": "image/png"}
+  ],
+  "manifest_validation": {
+    "status": "passed",
+    "manifest": "manifest.json",
+    "storyboard_record": "../../../../evidence/runs/CREATIVE-006-20261217T154401825860Z-f4bc8716/04_output_record.json",
+    "checks": [
+      "project ID consistency",
+      "storyboard SHA-256 consistency",
+      "exactly one complete scene mapping per scene",
+      "unique paths and hashes",
+      "safe project-relative paths with symlink resolution",
+      "readable files and Pillow decoding",
+      "PNG MIME and actual format",
+      "manifest dimensions and actual dimensions",
+      "16:9 aspect ratio within 2% relative tolerance",
+      "actual asset SHA-256 values"
+    ]
+  },
+  "provenance_note": "The six images are externally generated ChatGPT illustrations extracted from the approved composite. The deterministic image prompts are recorded as planned prompts only; they did not generate these images.",
+  "editorial_note": "The camera illustrations are conceptual visual assets and have not been verified for technical accuracy. Human editorial and factual review remain required."
+}

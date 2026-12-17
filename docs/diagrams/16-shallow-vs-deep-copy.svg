@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
+  <title id="title">Shallow copy versus deep copy</title>
+  <desc id="desc">A shallow copy creates separate outer dictionaries that share one nested mutable list. A deep copy creates separate outer dictionaries with independent nested lists.</desc>
+  <style>
+    text { font-family: sans-serif; fill: #102a43; }
+    .panel { stroke-width: 2; }
+    .bad { fill: #fff7ed; stroke: #c2410c; }
+    .good { fill: #ecfdf5; stroke: #15803d; }
+    .box { fill: #ffffff; stroke: #829ab1; stroke-width: 2; }
+    .shared { fill: #ffedd5; stroke: #c2410c; stroke-width: 2; }
+    .independent { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+  </style>
+  <rect width="1200" height="610" fill="#f8fafc"/>
+  <text x="40" y="45" font-size="28" font-weight="bold">Nested object ownership</text>
+
+  <rect class="panel bad" x="40" y="75" width="530" height="475" rx="14"/>
+  <text x="70" y="115" font-size="22" font-weight="bold">Shallow copy</text>
+  <text x="70" y="145" font-size="17">Outer objects differ; nested list is shared.</text>
+  <rect class="box" x="85" y="185" width="180" height="72" rx="10"/>
+  <text x="175" y="228" text-anchor="middle" font-size="19">Object A</text>
+  <rect class="box" x="345" y="185" width="180" height="72" rx="10"/>
+  <text x="435" y="228" text-anchor="middle" font-size="19">Object B</text>
+  <path d="M175 257v70" stroke="#c2410c" stroke-width="3" fill="none"/>
+  <path d="m165 317 10 14 10-14" fill="#c2410c"/>
+  <path d="M435 257v70" stroke="#c2410c" stroke-width="3" fill="none"/>
+  <path d="m425 317 10 14 10-14" fill="#c2410c"/>
+  <rect class="shared" x="145" y="337" width="320" height="92" rx="10"/>
+  <text x="305" y="375" text-anchor="middle" font-size="19" font-weight="bold">One shared nested list</text>
+  <text x="305" y="405" text-anchor="middle" font-size="17">A change through B also changes A.</text>
+  <text x="305" y="490" text-anchor="middle" font-size="17">copy.copy() or dict.copy()</text>
+
+  <rect class="panel good" x="630" y="75" width="530" height="475" rx="14"/>
+  <text x="660" y="115" font-size="22" font-weight="bold">Deep copy</text>
+  <text x="660" y="145" font-size="17">Outer objects and nested lists are independent.</text>
+  <rect class="box" x="675" y="185" width="180" height="72" rx="10"/>
+  <text x="765" y="228" text-anchor="middle" font-size="19">Object A</text>
+  <rect class="box" x="935" y="185" width="180" height="72" rx="10"/>
+  <text x="1025" y="228" text-anchor="middle" font-size="19">Object B</text>
+  <path d="M765 257v70" stroke="#15803d" stroke-width="3" fill="none"/>
+  <path d="m755 317 10 14 10-14" fill="#15803d"/>
+  <path d="M1025 257v70" stroke="#15803d" stroke-width="3" fill="none"/>
+  <path d="m1015 317 10 14 10-14" fill="#15803d"/>
+  <rect class="independent" x="680" y="337" width="170" height="92" rx="10"/>
+  <text x="765" y="375" text-anchor="middle" font-size="18" font-weight="bold">Nested list A</text>
+  <text x="765" y="405" text-anchor="middle" font-size="16">independent</text>
+  <rect class="independent" x="940" y="337" width="170" height="92" rx="10"/>
+  <text x="1025" y="375" text-anchor="middle" font-size="18" font-weight="bold">Nested list B</text>
+  <text x="1025" y="405" text-anchor="middle" font-size="16">independent</text>
+  <text x="895" y="490" text-anchor="middle" font-size="17">copy.deepcopy()</text>
+</svg>
