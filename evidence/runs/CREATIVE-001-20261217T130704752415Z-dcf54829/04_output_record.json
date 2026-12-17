@@ -1,0 +1,78 @@
+{
+  "project_id": "CREATIVE-001",
+  "source_id": "SONY-001",
+  "source_title": "Sony Alpha 7R III Instruction Manual",
+  "source_reference": "47287794M.pdf",
+  "source_pages": "30 (GB)",
+  "title": "How to Take Your First Photograph Using Intelligent Auto Mode",
+  "target_audience": "Complete photography beginners with no technical knowledge",
+  "learning_objective": "Take a photograph using Intelligent Auto mode.",
+  "content_format": "video_tutorial",
+  "language": "English",
+  "duration_seconds": 60,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "scene_title": "Introduction to Intelligent Auto Mode",
+      "duration_seconds": 10,
+      "shot_type": "wide_shot",
+      "visual_direction": "Show the Sony Alpha 7R III camera on a bright neutral background with the presenter nearby, smiling and ready to explain.",
+      "narration": "Welcome! Today, you'll learn how to take your first photograph using the Intelligent Auto mode on the Sony Alpha 7R III camera. It's simple and perfect for beginners.",
+      "on_screen_text": "Take Your First Photo\nUsing Intelligent Auto Mode",
+      "source_quote": null
+    },
+    {
+      "scene_number": 2,
+      "scene_title": "Selecting Intelligent Auto Mode",
+      "duration_seconds": 12,
+      "shot_type": "close_up",
+      "visual_direction": "Close-up of the mode dial and lock release button on the camera. The presenter's hand demonstrates pressing the lock release button and turning the dial to 'Intelligent Auto'.",
+      "narration": "First, select Intelligent Auto mode by pressing the lock release button and turning the mode dial until you see 'Intelligent Auto'. This mode helps the camera choose the best settings for your photo.",
+      "on_screen_text": "Select Intelligent Auto mode\nusing the mode dial and lock release button",
+      "source_quote": "Select Intelligent Auto mode using the mode dial and its lock release button."
+    },
+    {
+      "scene_number": 3,
+      "scene_title": "Composing Your Image",
+      "duration_seconds": 12,
+      "shot_type": "medium_shot",
+      "visual_direction": "Show the presenter holding the camera, looking through the viewfinder then switching to the monitor to compose a scene. The background remains bright and neutral.",
+      "narration": "Next, compose your image by looking through the viewfinder or using the monitor on the back of the camera. Find what you want to capture and frame it nicely.",
+      "on_screen_text": "Compose the image\nusing the viewfinder or monitor",
+      "source_quote": "Compose the image using the viewfinder or monitor."
+    },
+    {
+      "scene_number": 4,
+      "scene_title": "Adjusting Zoom (If Available)",
+      "duration_seconds": 8,
+      "shot_type": "medium_shot",
+      "visual_direction": "Focus on the zoom ring of the zoom lens attached to the camera. The presenter gently turns the zoom ring to adjust framing.",
+      "narration": "If your camera has a zoom lens attached, you can adjust the zoom to get closer or wider views of your subject.",
+      "on_screen_text": "Adjust the zoom if a zoom lens is attached",
+      "source_quote": "Adjust the zoom if a zoom lens is attached."
+    },
+    {
+      "scene_number": 5,
+      "scene_title": "Focusing the Shot",
+      "duration_seconds": 8,
+      "shot_type": "close_up",
+      "visual_direction": "Close-up on the shutter button as the presenter presses it halfway. Show the camera's focus indicator lighting up on the screen or viewfinder.",
+      "narration": "Press the shutter button halfway to focus. When you see the focus indicator light up, your subject is in focus and ready to capture.",
+      "on_screen_text": "Press shutter halfway to focus",
+      "source_quote": "Press the shutter button halfway to focus. When the focus indicator lights up,"
+    },
+    {
+      "scene_number": 6,
+      "scene_title": "Taking the Photograph",
+      "duration_seconds": 10,
+      "shot_type": "close_up",
+      "visual_direction": "Close-up on the shutter button being pressed fully. Follow with the camera capturing the image, confirmed by a shutter sound or light.",
+      "narration": "Finally, press the shutter button all the way down to take your photograph. Congratulations, you've captured your first photo!",
+      "on_screen_text": "Press shutter fully to take the photo",
+      "source_quote": "When the focus indicator lights up, press the shutter button fully to take the photograph."
+    }
+  ],
+  "warnings": [],
+  "status": "draft",
+  "created_at": "2026-12-17T13:07:20.382702Z"
+}

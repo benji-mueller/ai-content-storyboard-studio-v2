@@ -53,3 +53,12 @@ media_production/CREATIVE-008/exports/storyboard.html
 *.ipynb
 notebooks/
 learning_notebook/
+
+# Historical fixtures required by automated tests
+!evidence/runs/CREATIVE-001-20261217T130704752415Z-dcf54829/
+!evidence/runs/CREATIVE-001-20261217T130704752415Z-dcf54829/04_output_record.json
+!evidence/runs/CREATIVE-004-20261217T132423996769Z-44457352/
+!evidence/runs/CREATIVE-004-20261217T132423996769Z-44457352/04_output_record.json
+!evidence/runs/CREATIVE-005-20261217T151328382074Z-8e563814/
+!evidence/runs/CREATIVE-005-20261217T151328382074Z-8e563814/01_input.json
+!evidence/runs/CREATIVE-005-20261217T151328382074Z-8e563814/03_llm_response.json
