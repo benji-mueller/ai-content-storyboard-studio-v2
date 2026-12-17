@@ -62,3 +62,8 @@ learning_notebook/
 !evidence/runs/CREATIVE-005-20261217T151328382074Z-8e563814/
 !evidence/runs/CREATIVE-005-20261217T151328382074Z-8e563814/01_input.json
 !evidence/runs/CREATIVE-005-20261217T151328382074Z-8e563814/03_llm_response.json
+
+# Successful integration evidence for Project 1 submission
+!evidence/runs/CREATIVE-009-20261217T185656482847Z-8fc7d2af/
+!evidence/runs/CREATIVE-009-20261217T185656482847Z-8fc7d2af/04_output_record.json
+!evidence/runs/CREATIVE-009-20261217T185656482847Z-8fc7d2af/06_run_summary.json

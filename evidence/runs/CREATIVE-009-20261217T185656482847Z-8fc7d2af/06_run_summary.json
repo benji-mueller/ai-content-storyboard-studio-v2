@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "project_id": "CREATIVE-009",
+  "started_at": "2026-12-17T18:56:56.482686Z",
+  "finished_at": "2026-12-17T18:57:08.880663Z",
+  "last_completed_stage": "notion_delivery",
+  "request_state": "response_received",
+  "metrics": {
+    "requested_model": "gpt-4.1-mini",
+    "actual_returned_model": "gpt-4.1-mini-2025-04-14",
+    "input_tokens": 1133,
+    "output_tokens": 646,
+    "total_tokens": 1779,
+    "openai_call_duration_seconds": 11.087152374908328,
+    "notion_duplicate_check_duration_seconds": 0.43188975006341934,
+    "notion_delivery_duration_seconds": 0.7836036249063909,
+    "total_workflow_duration_seconds": 12.397648125188425,
+    "production_profile": "beginner_60s",
+    "correction_attempts": 0
+  }
+}

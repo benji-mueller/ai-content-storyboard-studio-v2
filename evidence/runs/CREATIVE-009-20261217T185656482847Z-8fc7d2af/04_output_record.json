@@ -1,0 +1,78 @@
+{
+  "project_id": "CREATIVE-009",
+  "source_id": "SONY-001",
+  "source_title": "Sony Alpha 7R III Instruction Manual",
+  "source_reference": "47287794M.pdf",
+  "source_pages": "30 (GB)",
+  "title": "Taking Your First Photograph Using Intelligent Auto Mode",
+  "target_audience": "Photography enthusiasts unfamiliar with the Sony Alpha 7R III",
+  "learning_objective": "Take a photograph using Intelligent Auto mode.",
+  "content_format": "video_tutorial",
+  "language": "English",
+  "duration_seconds": 60,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "scene_title": "Selecting Intelligent Auto Mode",
+      "duration_seconds": 10,
+      "shot_type": "medium_shot",
+      "visual_direction": "Show the presenter in the studio holding the camera with focus on their hand manipulating the mode dial and pressing the lock release button, filmed with warm rim lighting to highlight the camera controls against a dark minimalist background.",
+      "narration": "Select Intelligent Auto mode using the mode dial and its lock release button.",
+      "on_screen_text": "Select Intelligent Auto mode",
+      "source_quote": "Select Intelligent Auto mode using the mode dial and its lock release button."
+    },
+    {
+      "scene_number": 2,
+      "scene_title": "Composing the Image",
+      "duration_seconds": 10,
+      "shot_type": "over_the_shoulder",
+      "visual_direction": "Over-the-shoulder view of the presenter framing the shot through the camera's viewfinder and then switching to the monitor display, emphasizing composition with elegant, steady camera handling.",
+      "narration": "Compose the image using the viewfinder or monitor.",
+      "on_screen_text": "Compose image via viewfinder or monitor",
+      "source_quote": "Compose the image using the viewfinder or monitor."
+    },
+    {
+      "scene_number": 3,
+      "scene_title": "Adjusting the Zoom",
+      "duration_seconds": 10,
+      "shot_type": "close_up",
+      "visual_direction": "Close-up shot on the lens zoom ring as the presenter gently rotates it, illuminated by warm rim lighting against a dark studio background, highlighting precise zoom adjustment.",
+      "narration": "Adjust the zoom if a zoom lens is attached.",
+      "on_screen_text": "Adjust zoom if lens attached",
+      "source_quote": "Adjust the zoom if a zoom lens is attached."
+    },
+    {
+      "scene_number": 4,
+      "scene_title": "Focusing the Camera",
+      "duration_seconds": 10,
+      "shot_type": "medium_shot",
+      "visual_direction": "Presenter holds the camera steadily, pressing the shutter button halfway while looking through the viewfinder; focus indicator lights up subtly visible on the camera display.",
+      "narration": "Press the shutter button halfway to focus.",
+      "on_screen_text": "Press shutter halfway to focus",
+      "source_quote": "Press the shutter button halfway to focus."
+    },
+    {
+      "scene_number": 5,
+      "scene_title": "Confirming Focus",
+      "duration_seconds": 10,
+      "shot_type": "extreme_close_up",
+      "visual_direction": "Extreme close-up of the camera's focus indicator lighting up on the display screen, with subtle reflections enhancing the premium feel.",
+      "narration": "When the focus indicator lights up, press the shutter button fully to take the photograph.",
+      "on_screen_text": "Focus indicator lit? Press shutter fully",
+      "source_quote": "When the focus indicator lights up, press the shutter button fully to take the photograph."
+    },
+    {
+      "scene_number": 6,
+      "scene_title": "Taking the Photograph",
+      "duration_seconds": 10,
+      "shot_type": "wide_shot",
+      "visual_direction": "Wide shot of the presenter smoothly pressing the shutter button fully, capturing the moment the photo is taken, studio lighting accentuating the camera and presenter interaction.",
+      "narration": "Press the shutter button fully to take the photograph.",
+      "on_screen_text": "Press shutter fully to take photo",
+      "source_quote": "Press the shutter button halfway to focus. When the focus indicator lights up, press the shutter button fully to take the photograph."
+    }
+  ],
+  "warnings": [],
+  "status": "draft",
+  "created_at": "2026-12-17T18:57:08.092936Z"
+}
