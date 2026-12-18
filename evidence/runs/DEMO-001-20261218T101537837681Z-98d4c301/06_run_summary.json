@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "project_id": "DEMO-001",
+  "started_at": "2026-12-18T10:15:37.837567Z",
+  "finished_at": "2026-12-18T10:15:47.813458Z",
+  "last_completed_stage": "notion_delivery",
+  "request_state": "response_received",
+  "metrics": {
+    "requested_model": "gpt-4.1-mini",
+    "actual_returned_model": "gpt-4.1-mini-2025-04-14",
+    "input_tokens": 1133,
+    "output_tokens": 618,
+    "total_tokens": 1751,
+    "openai_call_duration_seconds": 8.69025362515822,
+    "notion_duplicate_check_duration_seconds": 0.4614677079953253,
+    "notion_delivery_duration_seconds": 0.7383310829754919,
+    "total_workflow_duration_seconds": 9.975777208106592,
+    "production_profile": "beginner_60s",
+    "correction_attempts": 0
+  }
+}

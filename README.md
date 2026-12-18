@@ -536,3 +536,17 @@ See `FUTURE_DEVELOPMENT.md` for the complete backlog.
 Developed by Benji Müller as part of the Ironhack AI Consulting & Integration Bootcamp, December 2026.
 
 The project explores the intersection of artificial intelligence, media production, instructional design and workflow automation.
+
+## Explore the Project
+
+### Interactive Learning Notebook — V4.0
+
+A visual and interactive learning handbook documenting the project's development, technical architecture, experiments, engineering decisions, failures, corrections and lessons learned.
+
+[Open the Learning Notebook website](https://benji-mueller.github.io/ai-content-storyboard-studio-v2/learning-notebook/) · [View source files](docs/learning-notebook/)
+
+### Project Presentation
+
+The final Ironhack Project 1 presentation introduces the real-world problem, the V2 solution, the multimedia production pipeline, validation safeguards and experimental results.
+
+[Download the presentation (PowerPoint)](docs/presentation/Storyboard_Studio_Presentation.pptx)

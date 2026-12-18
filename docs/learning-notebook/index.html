@@ -1,0 +1,195 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Engineering Learning Handbook V4.0 — Light</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f6;color:#171717;font:16px/1.75 "Helvetica Neue",Helvetica,Arial,sans-serif}aside{position:fixed;inset:0 auto 0 0;width:280px;background:#171717;color:white;padding:24px;overflow:auto}aside a{display:block;color:#eeeeee;text-decoration:none;padding:6px 0;font-size:13px}.library-nav summary{font-size:14px;margin:14px 0;cursor:pointer}#s0 h1{display:none}#s0 h2{border-top:1px solid #dedede;padding-top:24px;margin-top:32px}#s0 p:has(>img){display:inline-block;width:48%;vertical-align:top;margin:8px 1% 8px 0;background:#fafafa;border:1px solid #dedede;border-radius:0;padding:8px}#s0 p:has(>img:only-child){max-width:620px}#s0 img{display:block;width:100%;height:auto}#revision{scroll-margin-top:16px}@media(max-width:650px){#s0 p:has(>img){width:100%}}aside a:hover{text-decoration:underline}main{margin-left:280px;padding:40px max(24px,4vw);max-width:1450px}header{background:#ffffff;color:#171717;padding:34px;border-radius:0}header h1{font-size:36px;line-height:1.15;margin:10px 0}section{background:white;border:1px solid #dedede;border-radius:0;padding:30px;margin:24px 0;scroll-margin-top:12px}summary{font-size:25px;font-weight:700;cursor:pointer}section h1{font-size:24px}section h2{font-size:20px;margin-top:30px;color:#171717}section h3{font-size:17px}p{max-width:85ch}a{color:#171717;overflow-wrap:anywhere}pre{background:#171717;color:#f5f5f5;padding:18px;border-radius:7px;overflow:auto;font-size:13px}code{font-family:ui-monospace,monospace}table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow:auto}td,th{border:1px solid #dedede;padding:8px;text-align:left}th{background:#f1f1f1}img{max-width:100%;height:auto}figure{margin:18px 0;border:1px solid #dedede;padding:14px;border-radius:0}figcaption,.eyebrow,.top{font-size:12px;color:#626262}.atlas{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}input{width:100%;padding:10px;border:1px solid #b0b0b0;border-radius:6px;margin:12px 0}button{padding:7px 10px;cursor:pointer}.files{font-size:13px;overflow-wrap:anywhere} [hidden]{display:none!important}@media(max-width:800px){aside{position:static;width:auto;max-height:300px}main{margin:0;padding:16px}section{padding:18px}}@media print{aside,.top,button{display:none}main{margin:0;padding:0}section{break-inside:auto}}
+
+header{border:1px solid #dedede}header h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(32px,4vw,48px);letter-spacing:-.035em}section{position:relative}section>details>summary{padding-right:112px;font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:27px;line-height:1.3}section h2,section h3{font-weight:600;letter-spacing:-.02em}section h2,section h3,section h4,section h5,section h6{display:flex;align-items:baseline;justify-content:space-between;gap:16px}.heading-text{min-width:0}.top{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:11px;font-weight:500;letter-spacing:0;white-space:nowrap;text-decoration:none;color:#555}.top:hover,.top:focus-visible{text-decoration:underline;color:#000}.section-top{position:absolute;right:30px;top:57px}.topic-top{flex-shrink:0;margin-left:auto}aside{background:#fff;color:#171717;border-right:1px solid #dedede}aside a{color:#333}aside strong{letter-spacing:.08em;font-size:13px}button{background:white;border:1px solid #aaa;color:#171717}a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid #111;outline-offset:3px}@media(max-width:800px){.section-top{right:18px;top:45px}section>details>summary{font-size:23px}}@media(max-width:450px){.section-top{position:static;display:block;text-align:right;margin-top:8px}section>details>summary{padding-right:0}.topic-top{font-size:10px}}@media print{.top{display:none!important}}
+main img{cursor:zoom-in}main img:focus-visible{outline:2px solid #111;outline-offset:4px}#image-viewer{border:0;background:#fff;color:#171717;padding:16px;max-width:96vw;max-height:96vh;width:max-content;overflow:auto}#image-viewer::backdrop{background:rgba(0,0,0,.82)}.viewer-bar{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:12px}.viewer-bar button{font-size:15px}#viewer-image{display:block;width:min(88vw,1400px);max-width:100%;height:auto;max-height:78vh;object-fit:contain;cursor:default}#viewer-caption{font-size:13px;color:#555;margin:8px 0 0;max-width:85ch}@media print{#image-viewer{display:none!important}}
+.statusline{border-left:4px solid #316a45;padding:12px 16px;background:#f3f6f3}
+.metricgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin:22px 0}
+.metricgrid>div{border:1px solid #ddd;padding:16px}.metricgrid strong{display:block;font:32px Georgia,serif}
+.stylegrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:18px 0}
+.stylegrid figure{margin:0;padding:12px}.stylegrid img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#f5f5f5}
+.stylegrid h3{margin:0 0 4px;display:block}.stylegrid p{font-size:13px;margin:4px 0 12px}.stylegrid figcaption{margin-bottom:10px}
+@media(max-width:850px){.stylegrid{grid-template-columns:1fr}}
+</style></head><body><aside><strong>AI ENGINEERING / V4.0 LIGHT</strong><input id="search" placeholder="Search chapters…" aria-label="Search"><div id="count" aria-live="polite"></div><button onclick="toggleAll(true)">Expand</button> <button onclick="toggleAll(false)">Collapse</button><nav><a href="#s40">V4.0 · Project overview</a><a href="#s40styles">V4.0 · Three visual styles</a><a href="#s40git">V4.0 · GitHub and CI lesson</a><a href="#s40demo">V4.0 · Live demo and next steps</a><a href="#s0">Visual journey · 10 minutes</a><a href="#revision">11 essential questions</a><a href="https://github.com/benji-mueller/ai-content-storyboard-studio-v2">Source code on GitHub ↗</a></nav></aside><main id="top"><header><div>IRONHACK · WEEK 3 · DECEMBER 2026</div><h1>AI Engineering Learning Handbook</h1><p>From source material to a verified AI integration. Questions, mistakes, corrections and reusable principles.</p><p><strong>V4.0 · Public light edition · 18 December 2026</strong></p><p><a href="#s40">Project overview</a> · <a href="#s40styles">See the three styles</a> · <a href="#s0">10-minute visual journey</a></p><p>Selected learning material and generated illustrations only. Private run evidence and large multimedia archives are kept locally.</p></header><section id="s40"><details open><summary>V4.0 · Project 1 — completed multimedia prototype</summary>
+<p>Updated 18 December 2026. This is the latest project checkpoint; earlier chapters remain historical records of the learning process.</p>
+<div class="metricgrid"><div><strong>524</strong>Local automated tests passed (V2)</div><div><strong>62.725 s</strong>CREATIVE-009 live pipeline</div><div><strong>3 styles</strong>Same technical source, different creative briefs</div></div>
+<h2>Problem and target audience</h2><p>Technical information takes time to turn into a clear, accurate learning storyboard. The intended audiences are education, media production, corporate training and technical communication.</p>
+<h2>V1 → V2</h2><p>V1 established the validated source-to-Notion integration. V2 added deterministic production constraints, bounded targeted narration correction, reusable visual identity, illustrations, speech generation, measured timing and self-contained HTML. Python orchestrates the workflow, while AI handles the creative transformation.</p>
+<p class="statusline"><strong>Engineering decision from AGENTS.md:</strong> Python independently validates input and output and blocks invalid delivery; AI output is not treated as proof of truth.</p>
+<h2>Input, processing and destination</h2><p>Source: a structured excerpt from the Sony Alpha 7R III instruction manual, plus the client’s creative brief (audience, objective, duration, language, tone and visual style). Pydantic checks input and result contracts. Python coordinates OpenAI storyboard generation and correction, Notion draft delivery, image/audio generation and local HTML export.</p>
+<p><strong>Destination:</strong> validated draft record in Notion; local interactive storyboard with visual and production views, six illustrations and six individually playable narration clips. The project is a pre-production prototype, not a finished video or proof of factual accuracy.</p>
+<p><a href="https://github.com/benji-mueller/ai-content-storyboard-studio-v2">V2 source repository</a> · <a href="https://github.com/benji-mueller/ai-content-storyboard-studio">V1 baseline</a> · <a href="https://github.com/benji-mueller/ai-content-storyboard-studio-v2/actions">GitHub Actions</a></p></details><a class="top section-top" href="#top">Back to top ↑</a></section><section id="s40styles"><details open><summary>Three visual styles — actual results</summary><p>The following are actual generated frames from the three completed visual experiments, not mockups. Changing the brief alters style and can also alter scene selection; this is not a controlled style-only experiment.</p><div class="stylegrid"><figure><h3>Animated e-learning</h3><p>CREATIVE-008 · Colorful vector-style education</p><img src="v40/animated0.jpg" alt="Animated e-learning: selecting Intelligent Auto mode"><figcaption>Select Intelligent Auto mode</figcaption><img src="v40/animated1.jpg" alt="Animated e-learning: composing the image"><figcaption>Compose the image</figcaption><strong>26.568 s measured narration</strong></figure><figure><h3>Cinematic photography</h3><p>CREATIVE-009 · Photorealistic studio tutorial</p><img src="v40/cinematic0.jpg" alt="Cinematic photography: selecting Intelligent Auto mode"><figcaption>Select Intelligent Auto mode</figcaption><img src="v40/cinematic1.jpg" alt="Cinematic photography: composing the image"><figcaption>Compose the image</figcaption><strong>25.560 s measured narration</strong></figure><figure><h3>Graphite storyboard</h3><p>CREATIVE-010 · Hand-drawn pencil illustration</p><img src="v40/graphite0.jpg" alt="Graphite storyboard: selecting Intelligent Auto mode"><figcaption>Select Intelligent Auto mode</figcaption><img src="v40/graphite1.jpg" alt="Graphite storyboard: composing the image"><figcaption>Compose the image</figcaption><strong>29.832 s measured narration</strong></figure></div><table><thead><tr><th>Project</th><th>Scenes / duration</th><th>Measured narration</th><th>Timing checks</th></tr></thead><tbody><tr><td>CREATIVE-008</td><td>6 / 60 s</td><td>26.568 s</td><td>6/6 PASS</td></tr><tr><td>CREATIVE-009</td><td>6 / 60 s</td><td>25.560 s</td><td>6/6 PASS</td></tr><tr><td>CREATIVE-010</td><td>6 / 60 s</td><td>29.832 s</td><td>6/6 PASS</td></tr></tbody></table><p>CREATIVE-009: 61 narration words, no correction attempts, six generated images, estimated image cost $0.13459, successful Notion delivery. Audio cost and total billing were unavailable. CREATIVE-010: six illustrated ten-second scenes, measured audio 29.832 s versus 30.000 s estimated. Its scene timings were 5.448, 5.208, 5.664, 5.256, 4.104 and 4.152 seconds (all passed).</p><p><strong>Evidence boundary:</strong> the CREATIVE-010 figures come from the supplied successful browser screenshot; the six images come from its supplied production storyboard PDF. The original 010 HTML, MP3 files and raw run evidence were not supplied. All visuals are conceptual and require human technical/editorial review.</p></details><a class="top section-top" href="#top">Back to top ↑</a></section><section id="s40git"><details open><summary>GitHub publication — what the final CI check taught us</summary>
+<div class="metricgrid"><div><strong>63 s</strong>Complete CREATIVE-009 run (rounded)</div><div><strong>20m 08s</strong>Codex publication-preparation session</div></div>
+<blockquote>One of the funniest discoveries during this project was that our AI pipeline could generate an entire multimedia storyboard in 63 seconds, but our AI coding assistant spent considerably longer preparing the Git commit.</blockquote>
+<p>The assistant repeatedly validated a local workspace after small changes. Its final report counted 159 staged files (approximately 71.02 MB) and 524 passing local tests, with clean staged Gitleaks and pre-commit checks. Yet the initial GitHub Actions run found two failures: 522 passed, 2 failed.</p>
+<h2>Root cause, not an application defect</h2><p>Four historical fixtures existed locally but were omitted by the privacy-oriented Git ignore rules. Two tests used them. A clean checkout had no such files. The user inspected the failing test paths and JSON field names, searched for sensitive values, then explicitly included only the four missing fixtures, not the private run directories.</p>
+<table><thead><tr><th>Historical project</th><th>Required fixture</th></tr></thead><tbody><tr><td>CREATIVE-001</td><td>04_output_record.json</td></tr><tr><td>CREATIVE-004</td><td>04_output_record.json</td></tr><tr><td>CREATIVE-005</td><td>01_input.json and 03_llm_response.json</td></tr></tbody></table>
+<p>Fix commit <a href="https://github.com/benji-mueller/ai-content-storyboard-studio-v2/commit/9857f8e"><code>9857f8e</code></a> was pushed to main. A subsequent submission-evidence commit <a href="https://github.com/benji-mueller/ai-content-storyboard-studio-v2/commit/df2d8cf"><code>df2d8cf</code></a> added CREATIVE-009’s validated output and successful sanitized run summary. Raw Notion destination responses, secrets and personal absolute paths remain excluded from the intended public repository.</p>
+<p class="statusline"><strong>Lesson:</strong> Running 524 successful tests repeatedly is less useful than running them once in the right environment.</p>
+<p>Freeze the snapshot, check its actual dependencies, run tests in a clean checkout, scan once after final changes, and stop after meeting acceptance criteria. Security checks are still necessary. Elapsed timings are reported observations of different tasks—not a controlled AI-versus-human benchmark. Check the current <a href="https://github.com/benji-mueller/ai-content-storyboard-studio-v2/actions">Actions status</a>; this edition did not rerun or independently inspect live CI.</p></details><a class="top section-top" href="#top">Back to top ↑</a></section><section id="s40demo"><details open><summary>Live demo, safeguards and next steps</summary>
+<h2>Rehearsal — 18 December</h2><p>REHEARSAL-001 completed all stages in 61.61 seconds, with six images, six narration clips and production-ready timing. Image estimated cost $0.13374. The media preflight estimate of $0.60 for images plus $0.30 for audio is an application planning estimate—not a provider billing cap or total cost.</p>
+<h2>Demonstration sequence</h2><ol><li>Show the real-life problem and input contract: source content plus client creative brief.</li><li>Create a fresh project ID to avoid duplicate Notion delivery and protect old assets.</li><li>Run the default dry-run. It makes no external API requests or Notion writes.</li><li>Use <code>--live</code> (two ASCII hyphens) only when deliberately authorizing real API calls.</li><li>Show the validated Notion draft and generated multimedia storyboard.</li><li>Demonstrate invalid input: <code>duration_seconds: "sixty"</code> instead of the required integer <code>60</code>. The error stops the workflow before paid calls or delivery. This is a contract example, not a claim that text cannot be understood by AI.</li><li>Explain the AGENTS.md validation decision and why timing PASS is not final editorial approval.</li></ol>
+<h2>Practical command reference</h2><p>With the project environment activated and a valid new input file prepared:</p><pre><code>python -m src.pipeline /tmp/storyboard_demo.json \
+  --production-profile beginner_60s \
+  --correction-strategy targeted_narration</code></pre>
+<p>Append <code>--live</code> to authorize execution; the prototype defaults to the tested media settings. For a known successful result, open it locally without new requests:</p><pre><code>open media_production/CREATIVE-009/exports/storyboard_multimedia.html</code></pre>
+<p>Never rerun the same project ID blindly. The saved export and Notion draft are backups, not a new live run.</p>
+<h2>Next work</h2><ul><li>Test longer, more complex manuals and multi-step tutorials.</li><li>Build a client-facing source upload and creative brief form.</li><li>Improve presenter consistency and exact camera/control accuracy.</li><li>Expose style, voice, duration and pacing settings.</li><li>Measure manual versus automated production time, including review and revisions.</li><li>Track model lifecycle and actual billing where provider usage is available; preserve the human approval gate.</li></ul></details><a class="top section-top" href="#top">Back to top ↑</a></section><section id="s0"><div class="eyebrow">SECTION 01</div><details open><summary>Light version — the project in 10 minutes</summary><h1>Light version — the project in 10 minutes</h1>
+<p><strong>Start here.</strong> Seven short visual stories, followed by eleven revision questions. This public edition preserves the visual journey and revision questions. The full private reference library is kept separately.</p>
+<h2><span class="heading-text">01 · Start with a problem, not a tool</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h2>
+<p><strong>Question:</strong> How can we turn a technical manual into a useful educational storyboard?</p>
+<p><strong>Decision:</strong> One source, one AI transformation, one Notion destination. No agents or RAG needed for V1.</p>
+<p><img src="reference/docs/diagrams/01-system-architecture.svg" alt="The project architecture" /></p>
+<p><strong>Lesson:</strong> Start small and define success. Project journey.</p>
+<h2><span class="heading-text">02 · Give AI freedom, but give software control</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h2>
+<p><strong>Struggle:</strong> A normal ChatGPT answer is not necessarily predictable. Our first live quotation failed the exact-source check.</p>
+<p><strong>Solution:</strong> Python enforces the contracts and preserves the learning objective. AI writes the storyboard. Human review checks meaning and accuracy.</p>
+<p><img src="reference/docs/diagrams/02-python-vs-llm.svg" alt="Python and AI have different responsibilities" /></p>
+<p><img src="reference/docs/diagrams/03-correctness-layers.svg" alt="Correct structure is only one layer of correctness" /></p>
+<p><strong>Lesson:</strong> Structured output is not proof of truth. Contracts and AI.</p>
+<h2><span class="heading-text">03 · Expect things to go wrong</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h2>
+<p><strong>Struggle:</strong> Invalid input, duplicate IDs, rejected AI responses and uncertain Notion delivery.</p>
+<p><strong>Solution:</strong> Check early, stop safely, save available evidence and avoid blind retries.</p>
+<p><img src="reference/docs/diagrams/09-duplicate-before-llm.svg" alt="Check duplicates before paying for AI" /></p>
+<p><img src="illustrations/28-uncertain-delivery.svg" alt="Uncertain delivery needs reconciliation rather than blind retry" /></p>
+<p><strong>Lesson:</strong> Design failure paths before automating success. Evidence and failures.</p>
+<h2><span class="heading-text">04 · Test the test itself</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h2>
+<p><strong>Struggle:</strong> An expected-failure test stopped before reaching the broken code. Codex also once repeated an earlier task instead of creating the requested tests.</p>
+<p><strong>Solution:</strong> Inspect actual code, exercise the failure, use independent fixtures and verify unwanted calls never happen. The V1 baseline reached 375 passing local tests; V2 reached 524.</p>
+<p><img src="illustrations/23-strict-xfail.svg" alt="Expected failure must actually exercise the code" /></p>
+<p><img src="illustrations/31-verification.svg" alt="Independent verification" /></p>
+<p><strong>Lesson:</strong> A green result or confident report is not enough. Testing · AI-assisted engineering.</p>
+<h2><span class="heading-text">05 · Make evidence useful and safe</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h2>
+<p><strong>Struggle:</strong> A rejected response was initially lost; a failed write could leave incomplete JSON; validation errors could expose submitted values.</p>
+<p><strong>Solution:</strong> Capture available artifacts, publish complete files atomically, format errors safely and scan for secrets.</p>
+<p><img src="reference/docs/diagrams/10-evidence-crosscutting.svg" alt="Evidence is collected throughout the workflow" /></p>
+<p><img src="illustrations/25-atomic-publication.svg" alt="Publish a complete file instead of exposing a partial write" /></p>
+<p><strong>Lesson:</strong> Evidence must be trustworthy and security needs multiple layers. Evidence · Security.</p>
+<h2><span class="heading-text">06 · Make it work beyond your laptop</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h2>
+<p><strong>Struggle:</strong> A working local setup does not prove that dependencies are complete or that publication is safe.</p>
+<p><strong>Solution:</strong> Fresh environment, staged-file review, pre-commit scan and automatic GitHub Actions. At the V1 checkpoint, both remote jobs succeeded in 33 seconds; the detailed remote test count was not inspected. V2 later revealed missing test fixtures in CI; see the V4.0 publication case study.</p>
+<p><img src="illustrations/32-ci.svg" alt="Continuous integration after a push" /></p>
+<p><strong>Lesson:</strong> Automate verification as well as the business workflow. Publication.</p>
+<h2><span class="heading-text">07 · Measure value, not just speed</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h2>
+<p><strong>Question:</strong> Does the AI workflow actually save preparation time?</p>
+<p><strong>Finding:</strong> One successful live run took about 8.34 seconds, excluding manual preparation and human review. This is not a productivity benchmark.</p>
+<p><img src="reference/docs/diagrams/12-execution-time.svg" alt="Execution time is only part of the picture" /></p>
+<p><strong>Lesson:</strong> Compare manual work, direct ChatGPT use and the structured workflow, including quality and corrections. Research.</p>
+<h2 id="revision"><span class="heading-text">Eleven essential questions — revision sheet</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h2>
+<p>Try answering each question yourself before reading the main lesson. Use the main lessons to check your answers.</p>
+<table>
+<thead>
+<tr>
+  <th>Question</th>
+  <th>Main lesson</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>What should we build?</td>
+  <td>Define the problem before choosing technology.</td>
+</tr>
+<tr>
+  <td>Why not simply use ChatGPT?</td>
+  <td>Separate creative AI tasks from deterministic software.</td>
+</tr>
+<tr>
+  <td>Can structured AI output still be wrong?</td>
+  <td>Correct structure does not guarantee factual accuracy.</td>
+</tr>
+<tr>
+  <td>What if something fails halfway through?</td>
+  <td>Design for failure before automating success.</td>
+</tr>
+<tr>
+  <td>Can passing tests give false confidence?</td>
+  <td>Understand what a test actually proves.</td>
+</tr>
+<tr>
+  <td>Why collect execution evidence?</td>
+  <td>Make failures understandable and traceable.</td>
+</tr>
+<tr>
+  <td>Can error messages create security risks?</td>
+  <td>Protect information at multiple levels.</td>
+</tr>
+<tr>
+  <td>Can we trust Codex's reports?</td>
+  <td>Independently verify AI-generated work.</td>
+</tr>
+<tr>
+  <td>Will the application work on another computer?</td>
+  <td>Reproducibility matters.</td>
+</tr>
+<tr>
+  <td>What happens when we push to GitHub?</td>
+  <td>Automate engineering quality checks.</td>
+</tr>
+<tr>
+  <td>Have we proven that AI saves time?</td>
+  <td>Measure business value rather than assume it.</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="heading-text">Take these principles into the next project</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h2>
+<ul>
+<li>Define a small problem and explicit contracts.</li>
+<li>Let Python enforce rules; let AI handle creative language.</li>
+<li>Test failures, preserve evidence and protect sensitive data.</li>
+<li>Verify AI-generated work independently.</li>
+<li>Make the workflow reproducible and measure its real value.</li>
+</ul>
+<p><strong>The biggest lesson:</strong> AI integration means designing a reliable process around an unpredictable component.</p>
+<p>Visit the <a href="https://github.com/benji-mueller/ai-content-storyboard-studio-v2">V2 repository</a> for implementation details.</p>
+<h2><span class="heading-text">Case study: A valid storyboard can still fail production requirements</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h2>
+<p>We compared two live 60-second storyboard drafts using the same Sony manual source and beginner audience. CREATIVE-004 added production instructions, including six scenes, at most 100 narration words and a target of 130 words per minute. The application was unchanged.</p>
+<table>
+<thead>
+<tr>
+  <th>Measure</th>
+  <th style="text-align:right">CREATIVE-001</th>
+  <th style="text-align:right">CREATIVE-004</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Scenes</td>
+  <td style="text-align:right">6</td>
+  <td style="text-align:right">6</td>
+</tr>
+<tr>
+  <td>Video duration</td>
+  <td style="text-align:right">60 s</td>
+  <td style="text-align:right">60 s</td>
+</tr>
+<tr>
+  <td>Narration words</td>
+  <td style="text-align:right">155</td>
+  <td style="text-align:right">103</td>
+</tr>
+<tr>
+  <td>Estimated speech at 130 WPM</td>
+  <td style="text-align:right">71.5 s</td>
+  <td style="text-align:right">47.5 s</td>
+</tr>
+<tr>
+  <td>Scenes exceeding allocated time</td>
+  <td style="text-align:right">5</td>
+  <td style="text-align:right">1</td>
+</tr>
+</tbody>
+</table>
+<p>Word counts use Python <code>str.split()</code>. The observed reduction was 33.5%. The new output still exceeded its 100-word limit by three words; its 22-word introduction needs about 10.2 seconds but has only eight. Timing estimates exclude pauses. Both drafts passed existing application checks. This single comparison does not isolate prompt effects from model variability or establish factual accuracy.</p>
+<h3><span class="heading-text">The lesson</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h3>
+<p>A prompt is a request, not a guarantee. A schema checks structure; deterministic business rules can check measurable constraints. Human review remains necessary for accuracy and creative quality.</p>
+<pre><code class="language-python">words = sum(len(s[&quot;narration&quot;].split()) for s in scenes)
+within_budget = words &lt;= 100
+for scene in scenes:
+    estimated_seconds = len(scene[&quot;narration&quot;].split()) * 60 / 130
+    fits = estimated_seconds &lt;= scene[&quot;duration_seconds&quot;]
+</code></pre>
+<p>This is illustrative future validation, not code implemented in V1. A production validator should also reserve time for pauses and demonstrations.</p>
+<h3><span class="heading-text">Historical proposal (later implemented in V2)</span><a class="top topic-top" href="#top" aria-label="Back to top">Back to top ↑</a></h3>
+<p>Preserve both raw outputs. Provide the LLM with the measured violations and request a new revision. Validate again with a bounded correction loop before human approval, images and speech. Do not silently overwrite evidence or manually rewrite the AI result for this experiment. At that earlier V1 checkpoint no correction loop had been implemented or tested. V2 subsequently implemented bounded targeted narration correction.</p>
+<p>Historical JSON outputs are preserved in the full private learning archive.</p>
+</details><a class="top section-top" href="#top" aria-label="Back to top">Back to top ↑</a></section></main><dialog id="image-viewer" aria-label="Enlarged illustration"><div class="viewer-bar"><a id="viewer-original" target="_blank" rel="noopener">Open original image ↗</a><button id="viewer-close" type="button" autofocus>Close ×</button></div><img id="viewer-image" alt=""><p id="viewer-caption"></p></dialog><script>const sections=[...document.querySelectorAll('main section')];function toggleAll(v){sections.forEach(s=>s.querySelector('details').open=v)}document.getElementById('search').addEventListener('input',e=>{let q=e.target.value.toLowerCase().trim(),n=0;sections.forEach(s=>{let yes=s.textContent.toLowerCase().includes(q);s.hidden=!yes;if(yes){n++;if(q)s.querySelector('details').open=true}});document.getElementById('count').textContent=q?n+' matching sections':''});document.querySelectorAll('a[href^="#s"]').forEach(a=>a.onclick=()=>{document.getElementById('search').value='';sections.forEach(s=>s.hidden=false);document.getElementById('count').textContent='';document.querySelector(a.getAttribute('href')+' details').open=true;if(a.getAttribute('href')!=='#s0')void 0});document.querySelector('a[href="#revision"]').addEventListener('click',()=>{document.getElementById('search').value='';sections.forEach(s=>s.hidden=false);document.getElementById('count').textContent='';document.getElementById('revision').closest('section').querySelector('details').open=true});const viewer=document.getElementById('image-viewer');const viewerImage=document.getElementById('viewer-image');let previousImage=null;function enlarge(img){previousImage=img;viewerImage.src=img.src;viewerImage.alt=img.alt;document.getElementById('viewer-original').href=img.src;document.getElementById('viewer-caption').textContent=img.closest('figure')?.querySelector('figcaption')?.textContent||img.alt;viewer.showModal()}document.querySelectorAll('main img').forEach(img=>{img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','Enlarge image: '+(img.alt||'illustration'));img.title='Click to enlarge';img.addEventListener('click',e=>{e.preventDefault();enlarge(img)});img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();enlarge(img)}})});document.getElementById('viewer-close').addEventListener('click',()=>viewer.close());viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});viewer.addEventListener('close',()=>{viewerImage.removeAttribute('src');previousImage?.focus()});</script></body></html>
